@@ -1,0 +1,26 @@
+{
+  "name": "AffiNet VN — App KOL & Mua Sắm Thông Minh",
+  "short_name": "AffiNet VN",
+  "description": "App miễn phí cho Golfer, HLV Golf, Cầu thủ, Caddy, Các bà nội trợ, Tài xế, Sinh viên, Dân văn phòng, Người 40–50 tuổi và những ai đam mê Affiliate kiếm thu nhập: 1 chạm lấy link gửi Zalo/Facebook và tính hoa hồng thực nhận sau thuế 1,5%.",
+  "start_url": "/?source=pwa",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f4f7fa",
+  "theme_color": "#059669",
+  "lang": "vi",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

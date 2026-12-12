@@ -1,0 +1,2225 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https:; connect-src 'self'; object-src 'none'; base-uri 'self';" />
+  <title>Tính Hoa Hồng Thực Nhận &amp; Hướng Dẫn Thuế KOL 2026 — AffiNet VN</title>
+  <link rel="icon" type="image/png" href="/icon-192.png" />
+  <style>
+    :root {
+      --bg: #f4f7fa;
+      --bg2: #eaf0f6;
+      --card: #ffffff;
+      --border: #dce4ee;
+      --text: #0f172a;
+      --body: #334155;
+      --muted: #475569;
+      --emerald: #059669;
+      --emerald-dark: #047857;
+      --emerald-soft: #ecfdf5;
+      --blue: #0284c7;
+      --blue-soft: #f0f9ff;
+      --orange: #ea580c;
+      --orange-soft: #fff7ed;
+      --shadow: 0 4px 18px rgba(15, 23, 42, 0.06);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Header — Sáng, sạch, sắc nét */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+      box-shadow: 0 2px 10px rgba(15, 23, 42, 0.04);
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 68px;
+      gap: 12px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 800;
+      font-size: 19px;
+      color: var(--text);
+    }
+
+    .brand-icon {
+      width: 38px;
+      height: 38px;
+      border-radius: 11px;
+      background: linear-gradient(135deg, #10b981, #047857);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #ffffff;
+      font-size: 19px;
+      font-weight: 800;
+      box-shadow: 0 4px 10px rgba(5, 150, 105, 0.28);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--body);
+    }
+
+    .nav-links a:hover {
+      color: var(--emerald);
+    }
+
+    /* Curated Showcase & KOL Mode */
+    .showcase-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      margin-bottom: 20px;
+    }
+
+    .cat-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .cat-pill {
+      background: #ffffff;
+      border: 1.5px solid var(--border);
+      color: var(--body);
+      padding: 8px 15px;
+      border-radius: 999px;
+      font-size: 13.5px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .cat-pill.active,
+    .cat-pill:hover {
+      background: var(--emerald);
+      border-color: var(--emerald);
+      color: #ffffff;
+      box-shadow: 0 3px 10px rgba(5, 150, 105, 0.25);
+    }
+
+    .kol-bar {
+      background: var(--emerald-soft);
+      border: 1.5px solid #a7f3d0;
+      border-radius: 14px;
+      padding: 15px 18px;
+      margin-bottom: 22px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .kol-bar input {
+      background: #ffffff;
+      border: 1.5px solid #cbd5e1;
+      color: var(--text);
+      border-radius: 10px;
+      padding: 9px 13px;
+      font-size: 14px;
+      width: 220px;
+      font-weight: 600;
+    }
+
+    .kol-bar input:focus {
+      outline: none;
+      border-color: var(--emerald);
+    }
+
+    .prod-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .prod-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 12px;
+      box-shadow: var(--shadow);
+      transition: border-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .prod-card:hover {
+      border-color: var(--emerald);
+      transform: translateY(-2px);
+      box-shadow: 0 10px 24px rgba(15, 23, 42, 0.09);
+    }
+
+    .prod-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .prod-cat {
+      font-size: 11.5px;
+      font-weight: 800;
+      color: var(--emerald-dark);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    .prod-plat {
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: var(--blue-soft);
+      color: var(--blue);
+      border: 1px solid #bae6fd;
+    }
+
+    .status-strip {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      background: #ffffff;
+      border: 1px solid #a7f3d0;
+      border-radius: 12px;
+      padding: 11px 16px;
+      margin-bottom: 18px;
+      font-size: 13px;
+      color: var(--body);
+      box-shadow: 0 2px 10px rgba(5, 150, 105, 0.06);
+    }
+
+    .status-dot {
+      display: inline-block;
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: #10b981;
+      box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.22);
+      margin-right: 6px;
+    }
+
+    .prod-live-tag {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: nowrap;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--emerald-dark);
+      margin-top: 8px;
+    }
+
+    .prod-card h3 {
+      margin: 0;
+      font-size: 15.5px;
+      line-height: 1.42;
+      color: var(--text);
+      font-weight: 700;
+    }
+
+    .prod-note {
+      font-size: 13px;
+      color: var(--muted);
+      margin: 0;
+    }
+
+    .prod-metrics {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 8px;
+      background: var(--emerald-soft);
+      border: 1px solid #a7f3d0;
+      border-radius: 10px;
+      padding: 10px 12px;
+    }
+
+    .prod-price {
+      font-weight: 800;
+      font-size: 16px;
+      color: var(--text);
+    }
+
+    .prod-net {
+      font-weight: 800;
+      font-size: 13px;
+      color: var(--emerald-dark);
+      text-align: right;
+    }
+
+    .prod-actions {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 7px;
+    }
+
+    .prod-actions .btn {
+      padding: 9px 8px;
+      font-size: 12.5px;
+      min-height: 42px;
+    }
+
+    .trust-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+
+    .trust-card {
+      background: #ffffff;
+      border: 1.5px solid #a7f3d0;
+      border-top: 4px solid var(--emerald);
+      border-radius: 14px;
+      padding: 20px;
+      box-shadow: var(--shadow);
+    }
+
+    .trust-card h3 {
+      margin: 0 0 8px;
+      font-size: 16px;
+      color: var(--emerald-dark);
+    }
+
+    .trust-card p {
+      margin: 0;
+      font-size: 13.5px;
+      color: var(--body);
+    }
+
+    /* Smartphone Quick-Link Box & Accessibility Large Mode */
+    .quick-box {
+      background: #ffffff;
+      border: 1.5px solid #a7f3d0;
+      border-top: 5px solid var(--emerald);
+      border-radius: 18px;
+      padding: 24px;
+      box-shadow: 0 8px 26px rgba(5, 150, 105, 0.08);
+    }
+
+    .subid-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 10px 0 14px;
+    }
+
+    .subid-chip {
+      background: #f8fafc;
+      border: 1.5px solid #cbd5e1;
+      color: var(--body);
+      padding: 7px 13px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .subid-chip.active,
+    .subid-chip:hover {
+      border-color: var(--emerald);
+      color: #ffffff;
+      background: var(--emerald);
+    }
+
+    .quick-out {
+      background: var(--blue-soft);
+      border: 1.5px dashed #38bdf8;
+      border-radius: 10px;
+      padding: 12px 14px;
+      font-size: 13.5px;
+      color: #0c4a6e;
+      font-weight: 600;
+      word-break: break-all;
+      margin-bottom: 14px;
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      position: relative;
+    }
+
+    .lang-pill {
+      display: inline-flex;
+      align-items: center;
+      background: #f1f5f9;
+      border: 1.5px solid #cbd5e1;
+      border-radius: 9px;
+      padding: 2px;
+    }
+
+    .lang-pill button {
+      background: transparent;
+      border: none;
+      color: var(--body);
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 800;
+      padding: 5px 8px;
+      border-radius: 7px;
+      cursor: pointer;
+    }
+
+    .lang-pill button.active {
+      background: var(--emerald);
+      color: #ffffff;
+    }
+
+    .support-wrap {
+      position: relative;
+    }
+
+    .support-menu {
+      display: none;
+      position: absolute;
+      right: 0;
+      top: calc(100% + 10px);
+      z-index: 110;
+      width: 240px;
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 18px;
+      padding: 10px;
+      box-shadow: 0 14px 36px rgba(15, 23, 42, 0.14);
+    }
+
+    .support-menu.open {
+      display: block;
+    }
+
+    .support-item {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      width: 100%;
+      padding: 11px 14px;
+      border-radius: 12px;
+      font-size: 14.5px;
+      font-weight: 600;
+      color: #0f172a;
+      background: transparent;
+      border: none;
+      text-align: left;
+      cursor: pointer;
+      font-family: inherit;
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+
+    .support-item:hover,
+    .support-item.hi {
+      background: #ecfdf5;
+      color: #047857;
+    }
+
+    .support-item .si-ico {
+      width: 24px;
+      height: 24px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 17px;
+      flex-shrink: 0;
+    }
+
+    .btn-a11y {
+      background: #f1f5f9;
+      color: var(--text);
+      border: 1.5px solid #cbd5e1;
+      padding: 8px 12px;
+      border-radius: 9px;
+      font-size: 13px;
+      font-weight: 800;
+      cursor: pointer;
+    }
+
+    .btn-a11y.active {
+      background: var(--emerald);
+      color: #ffffff;
+      border-color: var(--emerald);
+    }
+
+    /* Chế độ Chữ To (40-50t & Ngoài trời nắng sân Golf) */
+    body.large-mode {
+      font-size: 18px;
+    }
+
+    body.large-mode .btn {
+      font-size: 16px;
+      min-height: 50px;
+      padding: 12px 18px;
+    }
+
+    body.large-mode .prod-card h3 {
+      font-size: 18.5px;
+    }
+
+    body.large-mode .prod-note,
+    body.large-mode .section-sub {
+      font-size: 16px;
+      color: var(--body);
+    }
+
+    body.large-mode .prod-price {
+      font-size: 19px;
+    }
+
+    body.large-mode .prod-net {
+      font-size: 15.5px;
+    }
+
+    body.large-mode .field input,
+    body.large-mode .field select,
+    body.large-mode .kol-bar input {
+      font-size: 17px;
+      padding: 13px 14px;
+    }
+
+    body.large-mode .cat-pill {
+      font-size: 15.5px;
+      padding: 10px 16px;
+    }
+
+    /* Mobile Bottom App Tab Bar — Trắng sáng, sắc nét */
+    .mobile-tabbar {
+      display: none;
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 90;
+      background: rgba(255, 255, 255, 0.98);
+      backdrop-filter: blur(14px);
+      border-top: 1px solid var(--border);
+      box-shadow: 0 -4px 16px rgba(15, 23, 42, 0.08);
+      padding: 8px 6px calc(8px + env(safe-area-inset-bottom, 0px));
+      grid-template-columns: repeat(4, 1fr);
+      gap: 4px;
+    }
+
+    .mobile-tabbar a,
+    .mobile-tabbar button {
+      background: transparent;
+      border: none;
+      color: var(--body);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 3px;
+      font-family: inherit;
+      font-size: 11.5px;
+      font-weight: 800;
+      padding: 6px 4px;
+      border-radius: 10px;
+      cursor: pointer;
+    }
+
+    .mobile-tabbar a:active,
+    .mobile-tabbar button:active,
+    .mobile-tabbar .tab-hi {
+      color: var(--emerald-dark);
+      background: var(--emerald-soft);
+    }
+
+    .mobile-tabbar .ti {
+      font-size: 19px;
+      line-height: 1;
+    }
+
+    /* Install App Modal — Nền trắng dễ đọc */
+    .pwa-modal-bg {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: 120;
+      background: rgba(15, 23, 42, 0.55);
+      backdrop-filter: blur(5px);
+      align-items: center;
+      justify-content: center;
+      padding: 18px;
+    }
+
+    .pwa-modal-bg.open {
+      display: flex;
+    }
+
+    .pwa-modal {
+      background: #ffffff;
+      border: 1.5px solid #a7f3d0;
+      border-radius: 18px;
+      max-width: 460px;
+      width: 100%;
+      padding: 24px;
+      color: var(--text);
+      box-shadow: 0 20px 50px rgba(15, 23, 42, 0.22);
+    }
+
+    .pwa-step {
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-radius: 11px;
+      padding: 12px 14px;
+      margin-bottom: 10px;
+      font-size: 13.5px;
+      color: var(--body);
+    }
+
+    @media (max-width: 860px) {
+
+      .prod-grid,
+      .trust-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .mobile-tabbar {
+        display: grid;
+      }
+
+      body {
+        padding-bottom: 84px;
+      }
+
+      .hero {
+        padding: 36px 0 28px;
+      }
+
+      .hide-sm {
+        display: none !important;
+      }
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      padding: 11px 18px;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 14px;
+      cursor: pointer;
+      border: none;
+      transition: transform 0.15s ease, opacity 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-1px);
+      opacity: 0.96;
+    }
+
+    .btn-emerald {
+      background: linear-gradient(135deg, #059669, #047857);
+      color: #ffffff;
+      box-shadow: 0 4px 12px rgba(5, 150, 105, 0.26);
+    }
+
+    .btn-gold {
+      background: linear-gradient(135deg, #0284c7, #0369a1);
+      color: #ffffff;
+      box-shadow: 0 4px 12px rgba(2, 132, 199, 0.24);
+    }
+
+    .btn-warm {
+      background: linear-gradient(135deg, #f97316, #ea580c);
+      color: #ffffff;
+      box-shadow: 0 4px 12px rgba(234, 88, 12, 0.26);
+    }
+
+    .btn-outline {
+      background: #ffffff;
+      color: var(--text);
+      border: 1.5px solid #cbd5e1;
+    }
+
+    .btn-outline:hover {
+      border-color: var(--emerald);
+      color: var(--emerald-dark);
+    }
+
+    /* Hero — Nền sáng trong trẻo, thiện cảm */
+    .hero {
+      padding: 58px 0 42px;
+      text-align: center;
+      background: linear-gradient(180deg, #ecfdf5 0%, #f4f7fa 100%);
+      border-bottom: 1px solid #e2e8f0;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 6px 15px;
+      border-radius: 999px;
+      background: #ffffff;
+      border: 1.5px solid #a7f3d0;
+      color: var(--emerald-dark);
+      font-size: 12px;
+      font-weight: 800;
+      margin-bottom: 16px;
+      box-shadow: 0 2px 8px rgba(5, 150, 105, 0.1);
+    }
+
+    .hero h1 {
+      font-size: clamp(1.9rem, 4.3vw, 3.1rem);
+      line-height: 1.18;
+      margin: 0 auto 16px;
+      max-width: 840px;
+      font-weight: 800;
+      color: var(--text);
+    }
+
+    .hero h1 span {
+      color: var(--emerald);
+    }
+
+    .hero p {
+      color: var(--body);
+      font-size: 16px;
+      max-width: 680px;
+      margin: 0 auto 24px;
+    }
+
+    .hero-cta {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+    }
+
+    .ref-note {
+      font-size: 13px;
+      color: var(--muted);
+      margin-top: 14px;
+    }
+
+    /* Interactive Calculator Section */
+    .section {
+      padding: 40px 0;
+    }
+
+    .section-title {
+      font-size: 25px;
+      font-weight: 800;
+      margin: 0 0 8px;
+      color: var(--text);
+    }
+
+    .section-sub {
+      color: var(--body);
+      margin: 0 0 24px;
+      font-size: 14.5px;
+    }
+
+    .calc-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 22px;
+      align-items: start;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 24px;
+      box-shadow: var(--shadow);
+    }
+
+    .row-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+
+    .row-3 {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 12px;
+    }
+
+    .field {
+      margin-bottom: 14px;
+    }
+
+    .field label {
+      display: block;
+      font-size: 13px;
+      color: var(--text);
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+
+    .field input,
+    .field select {
+      width: 100%;
+      background: #ffffff;
+      border: 1.5px solid #cbd5e1;
+      color: var(--text);
+      border-radius: 10px;
+      padding: 10px 12px;
+      font-size: 14.5px;
+      font-family: inherit;
+      font-weight: 600;
+    }
+
+    .field input:focus,
+    .field select:focus {
+      outline: none;
+      border-color: var(--emerald);
+      box-shadow: 0 0 0 3px rgba(5, 150, 105, 0.14);
+    }
+
+    .toggle {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 13.5px;
+      color: var(--body);
+      cursor: pointer;
+    }
+
+    .toggle input {
+      margin-top: 3px;
+      accent-color: var(--emerald);
+      width: 17px;
+      height: 17px;
+    }
+
+    .result-box {
+      background: linear-gradient(135deg, #059669, #047857);
+      border-radius: 14px;
+      padding: 22px;
+      text-align: center;
+      margin-bottom: 16px;
+      color: #ffffff;
+      box-shadow: 0 8px 20px rgba(5, 150, 105, 0.25);
+    }
+
+    .result-box small {
+      color: #d1fae5;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      font-size: 11.5px;
+    }
+
+    .result-box .big {
+      font-size: 38px;
+      font-weight: 800;
+      color: #ffffff;
+      margin: 6px 0;
+    }
+
+    .bk-row {
+      display: flex;
+      justify-content: space-between;
+      padding: 9px 0;
+      border-bottom: 1px dashed #cbd5e1;
+      font-size: 14px;
+      color: var(--body);
+    }
+
+    .bk-row.neg strong {
+      color: #dc2626;
+    }
+
+    .bk-row.tot {
+      border-bottom: none;
+      color: var(--emerald-dark);
+      font-size: 15.5px;
+      font-weight: 800;
+      padding-top: 10px;
+    }
+
+    .proj-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+      margin-top: 14px;
+    }
+
+    .proj {
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 11px 12px;
+    }
+
+    .proj span {
+      font-size: 12px;
+      color: var(--muted);
+      display: block;
+      font-weight: 600;
+    }
+
+    .proj strong {
+      color: var(--orange);
+      font-size: 15.5px;
+      font-weight: 800;
+    }
+
+    /* Features Grid */
+    .feat-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .feat-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 22px;
+      box-shadow: var(--shadow);
+    }
+
+    .feat-card h3 {
+      margin: 10px 0 8px;
+      font-size: 16.5px;
+      color: var(--text);
+    }
+
+    .feat-card p {
+      margin: 0;
+      font-size: 13.5px;
+      color: var(--body);
+    }
+
+    .feat-icon {
+      font-size: 26px;
+    }
+
+    /* Referral Banner */
+    .ref-banner {
+      background: linear-gradient(135deg, #059669, #0284c7);
+      border-radius: 18px;
+      color: #ffffff;
+      padding: 34px 28px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      box-shadow: 0 12px 28px rgba(5, 150, 105, 0.22);
+    }
+
+    .ref-banner h2 {
+      margin: 0 0 6px;
+      font-size: 24px;
+      color: #ffffff;
+    }
+
+    .ref-banner p {
+      margin: 0;
+      color: #ecfdf5;
+      max-width: 600px;
+      font-size: 14.5px;
+    }
+
+    .tax-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+      margin-bottom: 16px;
+    }
+
+    .tax-card {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--blue);
+      border-radius: 14px;
+      padding: 18px 20px;
+      box-shadow: var(--shadow);
+    }
+
+    .tax-card h3 {
+      margin: 0 0 8px;
+      font-size: 15.5px;
+      color: var(--text);
+    }
+
+    .tax-card p {
+      margin: 0;
+      font-size: 13.5px;
+      color: var(--body);
+    }
+
+    .tax-disclaimer {
+      background: #fffbeb;
+      border: 1.5px solid #fcd34d;
+      border-left: 5px solid #d97706;
+      border-radius: 12px;
+      padding: 16px 18px;
+      font-size: 13.5px;
+      color: #78350f;
+    }
+
+    .comm-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+
+    .comm-card {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 22px;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .comm-card h3 {
+      margin: 0 0 6px;
+      font-size: 16.5px;
+      color: var(--text);
+    }
+
+    .comm-card p {
+      margin: 0;
+      font-size: 13.5px;
+      color: var(--body);
+    }
+
+    @media (max-width: 860px) {
+
+      .tax-grid,
+      .comm-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    /* Footer */
+    footer {
+      background: #ffffff;
+      border-top: 1px solid var(--border);
+      padding: 28px 0;
+      margin-top: 40px;
+      color: var(--muted);
+      font-size: 13.5px;
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    @media (max-width: 860px) {
+
+      .calc-grid,
+      .feat-grid,
+      .row-3,
+      .row-2 {
+        grid-template-columns: 1fr;
+      }
+
+      .nav-links {
+        display: none;
+      }
+    }
+
+    /* v3.0 Zero-Friction UX: Role Switcher, 3-Step Journey, Search/Sort & Pagination */
+    .role-switch {
+      display: inline-flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      background: #ffffff;
+      border: 1.5px solid #a7f3d0;
+      border-radius: 999px;
+      padding: 5px;
+      gap: 6px;
+      margin-bottom: 18px;
+      box-shadow: 0 4px 16px rgba(5, 150, 105, 0.14);
+    }
+
+    .role-btn {
+      border: none;
+      background: transparent;
+      color: #334155;
+      font-family: inherit;
+      font-size: 14px;
+      font-weight: 800;
+      padding: 10px 20px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+
+    .role-btn:hover {
+      background: #ecfdf5;
+      color: #047857;
+    }
+
+    .role-btn.active {
+      background: linear-gradient(135deg, #059669, #047857);
+      color: #ffffff;
+      box-shadow: 0 4px 12px rgba(5, 150, 105, 0.28);
+    }
+
+    .steps-bar {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      margin-top: 22px;
+      text-align: left;
+    }
+
+    .step-item {
+      background: #ffffff;
+      border: 1px solid #dce4ee;
+      border-radius: 14px;
+      padding: 14px 16px;
+      display: flex;
+      align-items: flex-start;
+      gap: 11px;
+      box-shadow: 0 2px 10px rgba(15, 23, 42, 0.04);
+    }
+
+    .step-num {
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      background: #059669;
+      color: #ffffff;
+      font-weight: 800;
+      font-size: 14px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .step-item strong {
+      display: block;
+      font-size: 14px;
+      color: #0f172a;
+      margin-bottom: 2px;
+    }
+
+    .step-item span {
+      font-size: 12.5px;
+      color: #475569;
+      line-height: 1.4;
+      display: block;
+    }
+
+    .filter-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+      margin-bottom: 14px;
+    }
+
+    .search-box {
+      flex: 1;
+      min-width: 220px;
+      position: relative;
+    }
+
+    .search-box input {
+      width: 100%;
+      background: #ffffff;
+      border: 1.5px solid #cbd5e1;
+      color: #0f172a;
+      border-radius: 12px;
+      padding: 11px 14px 11px 38px;
+      font-size: 14.5px;
+      font-family: inherit;
+      font-weight: 600;
+    }
+
+    .search-box input:focus {
+      outline: none;
+      border-color: #059669;
+      box-shadow: 0 0 0 3px rgba(5, 150, 105, 0.12);
+    }
+
+    .search-box .s-ico {
+      position: absolute;
+      left: 12px;
+      top: 50%;
+      transform: translateY(-50%);
+      font-size: 16px;
+    }
+
+    .sort-select {
+      background: #ffffff;
+      border: 1.5px solid #cbd5e1;
+      color: #0f172a;
+      border-radius: 12px;
+      padding: 11px 14px;
+      font-size: 14px;
+      font-family: inherit;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .prod-thumb {
+      width: 100%;
+      height: 210px;
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 11px;
+      margin-bottom: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 12px 16px;
+      background: linear-gradient(135deg, #ecfdf5, #f0f9ff);
+      border: 1px solid #d1fae5;
+      overflow: hidden;
+    }
+
+    .prod-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+
+    .prod-thumb .pt-ico {
+      font-size: 36px;
+      line-height: 1;
+    }
+
+    .prod-thumb .pt-comm {
+      background: #059669;
+      color: #ffffff;
+      font-weight: 800;
+      font-size: 13px;
+      padding: 6px 11px;
+      border-radius: 999px;
+      box-shadow: 0 3px 8px rgba(5, 150, 105, 0.22);
+    }
+
+    .load-more-wrap {
+      text-align: center;
+      margin-top: 22px;
+    }
+
+    body.buyer-mode .kol-only {
+      display: none !important;
+    }
+
+    @media (max-width: 860px) {
+      .steps-bar {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .my-niches-bar {
+      background: #f0f9ff;
+      border: 1.5px solid #bae6fd;
+      border-radius: 14px;
+      padding: 14px 16px;
+      margin-bottom: 16px;
+    }
+
+    .my-niches-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 10px;
+      font-size: 13.5px;
+    }
+
+    .niche-checks {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+    }
+
+    .niche-chk {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      background: #ffffff;
+      border: 1.5px solid #cbd5e1;
+      border-radius: 999px;
+      padding: 5px 12px;
+      font-size: 12.5px;
+      font-weight: 700;
+      color: #334155;
+      cursor: pointer;
+      user-select: none;
+      transition: all 0.15s ease;
+    }
+
+    .niche-chk.on {
+      background: #0284c7;
+      border-color: #0284c7;
+      color: #ffffff;
+    }
+
+    /* ── AffiNet VN v4.0: Zero-to-KOL Roadmap, KOL Dashboard, Direct Video Modal & 24/7 Bot FAB ── */
+    .steps-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+      margin-top: 16px;
+    }
+
+    @media(max-width:960px) {
+      .steps-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media(max-width:560px) {
+      .steps-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .step-card {
+      background: #fff;
+      border: 1.5px solid #dbe4ee;
+      border-radius: 16px;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 10px;
+      box-shadow: 0 4px 14px rgba(15, 23, 42, .04);
+      transition: transform .15s, border-color .15s;
+    }
+
+    .step-card:hover {
+      transform: translateY(-2px);
+      border-color: #059669;
+    }
+
+    .step-num {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 12px;
+      font-weight: 800;
+      color: #047857;
+      background: #ecfdf5;
+      border: 1px solid #a7f3d0;
+      padding: 3px 10px;
+      border-radius: 999px;
+      width: fit-content;
+    }
+
+    .step-card h3 {
+      font-size: 15.5px;
+      color: #0f172a;
+      margin: 4px 0;
+      line-height: 1.35;
+    }
+
+    .step-card p {
+      font-size: 13px;
+      color: #475569;
+      line-height: 1.5;
+      margin: 0;
+    }
+
+    .step-btns {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 4px;
+    }
+
+    .btn-vid {
+      background: #0f172a;
+      color: #fff;
+      border: none;
+      border-radius: 10px;
+      padding: 7px 11px;
+      font-size: 12.5px;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .btn-vid:hover {
+      background: #059669;
+    }
+
+    .dash-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+
+    .dash-tab {
+      background: #fff;
+      border: 1.5px solid #cbd5e1;
+      color: #334155;
+      border-radius: 12px;
+      padding: 9px 15px;
+      font-size: 13.5px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all .15s;
+    }
+
+    .dash-tab.active {
+      background: #059669;
+      border-color: #059669;
+      color: #fff;
+      box-shadow: 0 4px 12px rgba(5, 150, 105, .22);
+    }
+
+    .dash-panel {
+      display: none;
+      background: #fff;
+      border: 1.5px solid #dbe4ee;
+      border-radius: 16px;
+      padding: 18px;
+      box-shadow: 0 4px 16px rgba(15, 23, 42, .04);
+    }
+
+    .dash-panel.active {
+      display: block;
+    }
+
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+      margin: 14px 0;
+    }
+
+    @media(max-width:760px) {
+      .kpi-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    .kpi-card {
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 12px;
+      padding: 12px 14px;
+    }
+
+    .kpi-card.hi {
+      background: #ecfdf5;
+      border-color: #6ee7b7;
+    }
+
+    .kpi-lbl {
+      font-size: 11.5px;
+      font-weight: 700;
+      color: #64748b;
+      text-transform: uppercase;
+    }
+
+    .kpi-val {
+      font-size: 20px;
+      font-weight: 800;
+      color: #0f172a;
+      margin-top: 4px;
+    }
+
+    .kpi-card.hi .kpi-val {
+      color: #047857;
+    }
+
+    .sub-bar-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin: 8px 0;
+      font-size: 13px;
+    }
+
+    .sub-bar-track {
+      flex: 1;
+      height: 10px;
+      background: #e2e8f0;
+      border-radius: 999px;
+      overflow: hidden;
+    }
+
+    .sub-bar-fill {
+      height: 100%;
+      background: linear-gradient(90deg, #059669, #0284c7);
+      border-radius: 999px;
+    }
+
+    .cart-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 10px 12px;
+      border: 1px solid #e2e8f0;
+      border-radius: 12px;
+      margin-bottom: 8px;
+      background: #f8fafc;
+      flex-wrap: wrap;
+    }
+
+    .btn-save-cart {
+      background: #fffbeb;
+      color: #b45309;
+      border: 1px solid #fcd34d;
+      border-radius: 10px;
+      padding: 8px 10px;
+      font-size: 12.5px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .btn-save-cart.saved {
+      background: #f59e0b;
+      color: #fff;
+      border-color: #f59e0b;
+    }
+
+    .vid-modal-bg {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, .72);
+      z-index: 9999;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+
+    .vid-modal-bg.open {
+      display: flex;
+    }
+
+    .vid-modal-box {
+      background: #fff;
+      border-radius: 18px;
+      max-width: 440px;
+      width: 100%;
+      overflow: hidden;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, .35);
+    }
+
+    .vid-modal-hdr {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 12px 16px;
+      background: #0f172a;
+      color: #fff;
+    }
+
+    .vid-modal-body {
+      padding: 14px 16px;
+    }
+
+    .vid-modal-body video {
+      width: 100%;
+      max-height: 62vh;
+      border-radius: 12px;
+      background: #000;
+      display: block;
+    }
+
+    .vid-fallback {
+      display: none;
+      background: #f0fdf4;
+      border: 1.5px solid #86efac;
+      border-radius: 12px;
+      padding: 14px;
+      font-size: 13.5px;
+      line-height: 1.6;
+      color: #14532d;
+    }
+
+    .fab-wrap {
+      position: fixed;
+      right: 16px;
+      bottom: 76px;
+      z-index: 900;
+    }
+
+    @media(min-width:769px) {
+      .fab-wrap {
+        bottom: 22px;
+      }
+    }
+
+    .fab-btn {
+      background: linear-gradient(135deg, #059669, #0284c7);
+      color: #fff;
+      border: none;
+      border-radius: 999px;
+      padding: 11px 16px;
+      font-size: 13.5px;
+      font-weight: 800;
+      box-shadow: 0 8px 24px rgba(5, 150, 105, .35);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 7px;
+    }
+
+    .fab-pop {
+      display: none;
+      position: absolute;
+      right: 0;
+      bottom: 54px;
+      width: 260px;
+      background: #fff;
+      border: 1.5px solid #cbd5e1;
+      border-radius: 16px;
+      padding: 12px;
+      box-shadow: 0 16px 40px rgba(15, 23, 42, .18);
+    }
+
+    .fab-pop.open {
+      display: block;
+    }
+
+    .fab-link {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      padding: 9px 10px;
+      border-radius: 10px;
+      text-decoration: none;
+      color: #0f172a;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      border: none;
+      background: transparent;
+      width: 100%;
+      text-align: left;
+    }
+
+    .fab-link:hover {
+      background: #ecfdf5;
+      color: #047857;
+    }
+
+
+    /* ── v4.1 Crisp 5-Column Deal Card Grid (Square Photo + Floating Badges + Compact Body) ── */
+    .prod-grid {
+      display: grid !important;
+      grid-template-columns: repeat(5, 1fr) !important;
+      gap: 14px !important;
+    }
+
+    @media(max-width:1100px) {
+      .prod-grid {
+        grid-template-columns: repeat(3, 1fr) !important;
+      }
+    }
+
+    @media(max-width:640px) {
+      .prod-grid {
+        grid-template-columns: repeat(2, 1fr) !important;
+        gap: 10px !important;
+      }
+    }
+
+    .prod-card {
+      padding: 0 !important;
+      overflow: hidden;
+      border-radius: 14px !important;
+      gap: 0 !important;
+      background: #fff;
+      border: 1px solid #e2e8f0;
+    }
+
+    .prod-card:hover {
+      border-color: #ef4444;
+      transform: translateY(-3px);
+      box-shadow: 0 12px 24px rgba(15, 23, 42, .10);
+    }
+
+    .prod-thumb {
+      position: relative;
+      width: 100%;
+      height: auto !important;
+      aspect-ratio: 1/1;
+      border: none !important;
+      border-radius: 0 !important;
+      margin: 0 !important;
+      padding: 0 !important;
+      overflow: hidden;
+      background: #f8fafc;
+    }
+
+    .prod-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 0 !important;
+      display: block;
+      transition: transform .25s ease;
+    }
+
+    .prod-card:hover .prod-thumb img {
+      transform: scale(1.04);
+    }
+
+    .pt-badge-comm {
+      position: absolute;
+      top: 8px;
+      right: 8px;
+      background: #ef4444;
+      color: #fff;
+      font-size: 11.5px;
+      font-weight: 800;
+      padding: 3px 8px;
+      border-radius: 6px;
+      box-shadow: 0 2px 8px rgba(239, 68, 68, .35);
+      z-index: 2;
+    }
+
+    .pt-badge-comm.std {
+      background: #059669;
+      box-shadow: 0 2px 8px rgba(5, 150, 105, .3);
+    }
+
+    .pt-badge-cat {
+      position: absolute;
+      top: 8px;
+      left: 8px;
+      background: rgba(15, 23, 42, .72);
+      color: #fff;
+      font-size: 10.5px;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 6px;
+      backdrop-filter: blur(4px);
+      z-index: 2;
+    }
+
+    .pt-strip-live {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: rgba(15, 23, 42, .76);
+      color: #fff;
+      font-size: 11px;
+      font-weight: 600;
+      padding: 4px 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      backdrop-filter: blur(3px);
+    }
+
+    .prod-body {
+      padding: 10px 10px 11px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      justify-content: space-between;
+      gap: 7px;
+    }
+
+    .prod-card h3 {
+      font-size: 13px !important;
+      line-height: 1.38 !important;
+      font-weight: 700;
+      color: #0f172a;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+      min-height: 36px;
+      margin: 0 !important;
+    }
+
+    .prod-price-row {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .prod-price-red {
+      color: #dc2626;
+      font-size: 16px;
+      font-weight: 800;
+      line-height: 1.2;
+    }
+
+    .prod-net-sub {
+      color: #047857;
+      font-size: 11.5px;
+      font-weight: 700;
+      background: #ecfdf5;
+      padding: 2px 6px;
+      border-radius: 5px;
+      width: fit-content;
+    }
+
+    .prod-actions {
+      display: grid !important;
+      grid-template-columns: 1fr 1fr auto auto !important;
+      gap: 5px !important;
+      margin-top: 2px;
+    }
+
+    .prod-actions .btn,
+    .prod-actions .btn-save-cart {
+      padding: 6px 5px !important;
+      font-size: 11.5px !important;
+      min-height: 32px !important;
+      border-radius: 8px !important;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    body.buyer-mode .prod-actions {
+      grid-template-columns: 1fr 1fr auto !important;
+    }
+
+    body.large-mode .prod-grid {
+      grid-template-columns: repeat(3, 1fr) !important;
+    }
+
+    @media(max-width:760px) {
+      body.large-mode .prod-grid {
+        grid-template-columns: 1fr !important;
+      }
+    }
+
+    /* ── v4.2 Compact Calculator (Tiết kiệm 45% chiều cao, gọn sắc nét) ── */
+    #calculator {
+      padding: 18px 0 !important;
+    }
+
+    #calculator .section-title {
+      font-size: 20px !important;
+      margin-bottom: 4px !important;
+    }
+
+    #calculator .section-sub {
+      font-size: 13px !important;
+      margin-bottom: 12px !important;
+    }
+
+    #calculator .calc-grid {
+      gap: 14px !important;
+      align-items: stretch;
+    }
+
+    #calculator .card {
+      padding: 14px 16px !important;
+      border-radius: 14px !important;
+    }
+
+    #calculator .row-2,
+    #calculator .row-3 {
+      gap: 8px !important;
+      margin-bottom: 8px !important;
+    }
+
+    #calculator .field {
+      margin-bottom: 6px !important;
+    }
+
+    #calculator label {
+      font-size: 11.5px !important;
+      margin-bottom: 3px !important;
+    }
+
+    #calculator input,
+    #calculator select {
+      padding: 7px 10px !important;
+      font-size: 13.5px !important;
+      min-height: 36px !important;
+      border-radius: 9px !important;
+    }
+
+    #calculator .net-box {
+      padding: 12px 14px !important;
+      margin-bottom: 10px !important;
+      border-radius: 12px !important;
+    }
+
+    #calculator .net-big {
+      font-size: 26px !important;
+      margin: 2px 0 !important;
+    }
+
+    #calculator .bd-row {
+      padding: 4px 0 !important;
+      font-size: 13px !important;
+    }
+
+    #calculator .scale-grid {
+      gap: 8px !important;
+      margin-top: 8px !important;
+    }
+
+    #calculator .scale-card {
+      padding: 8px 10px !important;
+      border-radius: 10px !important;
+    }
+
+    #calculator .scale-val {
+      font-size: 15px !important;
+    }
+
+    #calculator .note-tax {
+      padding: 7px 10px !important;
+      font-size: 11.5px !important;
+      line-height: 1.4 !important;
+      margin-top: 6px !important;
+    }
+
+    .fab-btn {
+      padding: 8px 13px !important;
+      font-size: 12.5px !important;
+    }
+
+    /* ── v4.3 Compact Community, Tax & Audience Sections (Gọn sắc nét, không chiếm diện tích) ── */
+    #community,
+    #tax-guide,
+    #audience,
+    #features {
+      padding: 18px 0 !important;
+    }
+
+    #community .section-title,
+    #tax-guide .section-title,
+    #audience .section-title,
+    #features .section-title {
+      font-size: 19px !important;
+      margin-bottom: 4px !important;
+    }
+
+    #community .section-sub,
+    #tax-guide .section-sub,
+    #audience .section-sub,
+    #features .section-sub {
+      font-size: 13px !important;
+      margin-bottom: 12px !important;
+    }
+
+    #community .comm-grid {
+      gap: 12px !important;
+    }
+
+    #community .comm-card {
+      padding: 12px 14px !important;
+      border-radius: 12px !important;
+      gap: 8px !important;
+    }
+
+    #community .comm-card>div>div:first-child {
+      font-size: 20px !important;
+      margin-bottom: 4px !important;
+      display: inline-block;
+      margin-right: 6px;
+      vertical-align: middle;
+    }
+
+    #community .comm-card h3 {
+      font-size: 14.5px !important;
+      margin: 0 0 4px 0 !important;
+      display: inline;
+      vertical-align: middle;
+    }
+
+    #community .comm-card p {
+      font-size: 12.5px !important;
+      line-height: 1.45 !important;
+      margin: 4px 0 0 0 !important;
+    }
+
+    #community .comm-card .btn {
+      padding: 7px 10px !important;
+      font-size: 12.5px !important;
+      min-height: 34px !important;
+    }
+
+    #tax-guide .tax-grid,
+    #audience .feat-grid {
+      gap: 10px !important;
+    }
+
+    #tax-guide .tax-card,
+    #audience .feat-card {
+      padding: 12px 14px !important;
+      border-radius: 12px !important;
+    }
+
+    #tax-guide .tax-card h3,
+    #audience .feat-card h3 {
+      font-size: 14px !important;
+      margin-bottom: 4px !important;
+    }
+
+    #tax-guide .tax-card p,
+    #audience .feat-card p {
+      font-size: 12.5px !important;
+      line-height: 1.45 !important;
+    }
+
+    #audience .feat-icon {
+      font-size: 20px !important;
+      margin-bottom: 4px !important;
+    }
+
+    .tax-disclaimer {
+      padding: 10px 12px !important;
+      font-size: 12px !important;
+      margin-top: 10px !important;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav-inner">
+      <a href="/" class="brand"><span class="brand-icon">%</span><span>AffiNet VN</span></a>
+      <nav class="nav-links">
+        <a href="/">← Trang Chủ</a>
+        <a href="/#start">Bắt Đầu</a>
+        <a href="/#showcase">Kho Kèo</a>
+        <a href="/#kol-dashboard">Dashboard</a>
+        <a href="/tinh-thue.html" style="color:#059669;font-weight:800;">Tính Lãi &amp; Thuế</a>
+      </nav>
+      <div class="header-actions">
+        <a href="/" class="btn btn-outline" style="padding:7px 12px;font-size:13px;">← Về Kho Kèo</a>
+      </div>
+    </div>
+  </header>
+
+  <main style="padding-top:10px;">
+    <section class="section" id="calculator">
+    <div class="container">
+      <h2 class="section-title" data-i18n="ca_t">💰 Máy Tính Hoa Hồng Thực Nhận Online (Shopee &amp; TikTok Shop)</h2>
+      <p class="section-sub" data-i18n="ca_s">Nhập giá sản phẩm và % hoa hồng để biết ngay số tiền thực về ví sau phí
+        MCN và thuế Affiliate 10%.</p>
+
+      <div class="calc-grid">
+        <div class="card">
+          <div class="row-2">
+            <div class="field">
+              <label for="wPlat" data-i18n="c_plat">Sàn TMĐT</label>
+              <select id="wPlat">
+                <option value="shopee">Shopee VN</option>
+                <option value="tiktok">TikTok Shop VN</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="wPrice" data-i18n="c_price">Giá sản phẩm (VNĐ)</label>
+              <input type="number" id="wPrice" value="422036" min="0" step="1000" />
+            </div>
+          </div>
+
+          <div class="row-3">
+            <div class="field">
+              <label for="wBase" data-i18n="c_base">% Hoa hồng Sàn</label>
+              <input type="number" id="wBase" value="7" min="0" max="100" step="0.1" />
+            </div>
+            <div class="field">
+              <label for="wXtra" data-i18n="c_xtra">% Hoa hồng Xtra / Shop</label>
+              <input type="number" id="wXtra" value="0" min="0" max="100" step="0.1" />
+            </div>
+            <div class="field">
+              <label for="wMcn" data-i18n="c_mcn">% Phí MCN (nếu có)</label>
+              <input type="number" id="wMcn" value="0" min="0" max="100" step="0.5" />
+            </div>
+          </div>
+
+          <div class="row-2">
+            <div class="field">
+              <label for="wCap" data-i18n="c_cap">Trần hoa hồng / đơn (VNĐ, 0 = không trần)</label>
+              <input type="number" id="wCap" value="0" min="0" step="1000" />
+            </div>
+            <div class="field">
+              <label for="wOther" data-i18n="c_other">Chi phí rút / khác (VNĐ/đơn)</label>
+              <input type="number" id="wOther" value="0" min="0" step="500" />
+            </div>
+          </div>
+
+          <div class="field" style="margin-bottom:8px;">
+            <label for="wTaxRate" data-i18n="c_tax_mode_lbl">Mức khấu trừ thuế tại nguồn (Chuẩn 2026 — NĐ
+              252/2026/NĐ-CP)</label>
+            <select id="wTaxRate">
+              <option value="10" selected>Affiliate Shopee / TikTok Shop — Khấu trừ 10% (5% GTGT + 5% TNCN)</option>
+              <option value="7">Dịch vụ khác / Hộ kinh doanh — 7% (5% GTGT + 2% TNCN)</option>
+              <option value="1.5">Người bán hàng hóa trên sàn (Seller) — 1,5% (1% GTGT + 0,5% TNCN)</option>
+              <option value="0">Tạm tính trước thuế (0%)</option>
+            </select>
+          </div>
+          <div
+            style="font-size:12.5px;color:#475569;background:#fffbeb;border:1px solid #fde68a;border-radius:9px;padding:9px 11px;"
+            data-i18n-html="c_tax_note">
+            <strong>Lưu ý thực tế:</strong> Sàn TMĐT khấu trừ <strong>10%</strong> (5% GTGT + 5% TNCN) đối với hoa hồng
+            Tiếp thị liên kết trước khi trả về ví. Trường hợp tổng doanh thu năm dưới ngưỡng chịu thuế, cá nhân lưu giữ
+            chứng từ khấu trừ để làm thủ tục hoàn thuế trực tiếp với Cơ quan Thuế. <em>(Mức 1,5% chỉ áp dụng cho người
+              bán hàng hóa trên sàn.)</em>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="result-box">
+            <small data-i18n="ca_box">TIỀN THỰC NHẬN VỀ VÍ / 1 ĐƠN</small>
+            <div class="big" id="wNet">26.588 đ</div>
+            <div id="wEff" style="font-size:13px;color:#d1fae5;">Tỷ lệ thực nhận: 6,30% / giá bán</div>
+          </div>
+          <div class="bk-row"><span><span data-i18n="c_gross_lbl">Hoa hồng gộp</span> (<span
+                id="wTotPct">7.0%</span>)</span><strong id="wGross">29.543
+              đ</strong></div>
+          <div class="bk-row neg"><span data-i18n="c_mcn_cut">Trừ phí MCN</span><strong id="wMcnCut">-0 đ</strong></div>
+          <div class="bk-row neg"><span data-i18n="c_tax_cut">Trừ thuế GTGT/TNCN (<span
+                id="wTaxPctLbl">10%</span>)</span><strong id="wTaxCut">-2.954 đ</strong></div>
+          <div class="bk-row neg"><span data-i18n="c_oth_cut">Trừ phí khác</span><strong id="wOtherCut">-0 đ</strong>
+          </div>
+          <div class="bk-row tot"><span data-i18n="c_net_row">Thực nhận ròng / đơn</span><strong id="wNetRow">29.099
+              đ</strong></div>
+
+          <div class="proj-grid">
+            <div class="proj"><span data-i18n="c_p10">10 đơn / tháng</span><strong id="wP10">265.883 đ</strong></div>
+            <div class="proj"><span data-i18n="c_p50">50 đơn / tháng</span><strong id="wP50">1.329.413 đ</strong></div>
+            <div class="proj"><span data-i18n="c_p100">100 đơn / tháng</span><strong id="wP100">2.658.827 đ</strong>
+            </div>
+            <div class="proj"><span data-i18n="c_p500">500 đơn / tháng</span><strong id="wP500">13.294.134 đ</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+    <section class="section" id="tax-guide">
+    <div class="container">
+      <h2 class="section-title" data-i18n="tx_t">⚖️ Trung Tâm Dẫn Hướng Khai Báo Thuế Cho KOL (Văn Bản Còn Hiệu Lực)
+      </h2>
+      <p class="section-sub" data-i18n="tx_s">Tổng hợp hệ thống văn bản pháp luật đang có hiệu lực và cổng kê khai chính
+        thức của Cơ quan Thuế giúp KOL/KOC nắm đúng nghĩa vụ, làm nghề minh bạch và an tâm dài lâu.</p>
+
+      <div class="tax-grid">
+        <div class="tax-card">
+          <h3 data-i18n="tx1_t">1. Khấu trừ thuế Affiliate 10% tại sàn TMĐT (Shopee / TikTok Shop)</h3>
+          <p>Căn cứ <strong>Luật Thuế thu nhập cá nhân số 109/2025/QH15</strong> (Quốc hội thông qua ngày
+            <strong>27/11/2025</strong>, có hiệu lực từ <strong>01/07/2026</strong>) và <strong>Nghị định số
+              252/2026/NĐ-CP</strong> (ban hành 30/06/2026, hiệu lực 01/07/2026) của Chính phủ: Sàn TMĐT thực hiện khấu
+            trừ, nộp thuế thay tại nguồn ở mức
+            <strong>10% (5% GTGT + 5% TNCN)</strong> đối với thu nhập từ tiếp thị liên kết / dịch vụ trên sàn. (mức 1,5%
+            chỉ áp dụng cho người bán hàng hóa trên sàn).
+          </p>
+        </div>
+        <div class="tax-card">
+          <h3 data-i18n="tx2_t">2. Ngưỡng khấu trừ 10% với thu nhập ngoài sàn (Booking / CTV)</h3>
+          <p>Căn cứ <strong>Khoản 1 Điều 25 Nghị định số 253/2026/NĐ-CP</strong> ngày <strong>15/05/2026</strong> của
+            Chính phủ: Cá nhân không ký hợp đồng lao động (CTV, khoán việc, booking trực tiếp) <strong>chỉ từ 5.000.000
+              VNĐ/lần trở lên</strong> mới phát sinh nghĩa vụ khấu trừ 10% tại nguồn (dưới 5.000.000 VNĐ/lần không khấu
+            trừ).</p>
+        </div>
+        <div class="tax-card">
+          <h3 data-i18n="tx3_t">3. Biểu mẫu Cam kết thu nhập &amp; Chứng từ khấu trừ điện tử</h3>
+          <p>• <strong>Mẫu 08/CK-TNCN</strong> ban hành kèm <strong>Thông tư số 80/2021/TT-BTC</strong> ngày
+            <strong>29/09/2021</strong> (sửa đổi, bổ sung bởi <strong>Thông tư số 28/2026/TT-BTC</strong> ngày
+            <strong>18/06/2026</strong> của Bộ Tài chính) khi ước tính tổng thu nhập năm chưa đến ngưỡng chịu
+            thuế.<br />• <strong>Chứng từ khấu trừ thuế điện tử:</strong> Căn cứ <strong>Điều 31, Điều 32 Nghị định số
+              123/2020/NĐ-CP</strong> ngày <strong>19/10/2020</strong> (sửa đổi, bổ sung bởi <strong>Nghị định số
+              254/2026/NĐ-CP</strong> ngày <strong>20/05/2026</strong>).
+          </p>
+        </div>
+        <div class="tax-card">
+          <h3 data-i18n="tx4_t">4. Cổng Kê Khai Chính Thức Của Nhà Nước (Tự Thực Hiện)</h3>
+          <p style="margin-bottom:10px;">KOL tự tra cứu mã số thuế, kiểm tra chứng từ khấu trừ và thực hiện quyết toán
+            thuế trực tiếp trên cổng chính thức của Cơ quan Thuế (miễn phí):</p>
+          <div style="display:flex;flex-wrap:wrap;gap:8px;">
+            <a href="https://canhan.gdt.gov.vn/" target="_blank" rel="noopener noreferrer" class="btn btn-outline"
+              style="padding:7px 12px;font-size:12.5px;" data-i18n="tx_b1">🏛️ Cổng Thuế Cá Nhân (eTax)</a>
+            <a href="https://dichvucong.gov.vn/" target="_blank" rel="noopener noreferrer" class="btn btn-outline"
+              style="padding:7px 12px;font-size:12.5px;" data-i18n="tx_b2">🇻🇳 Cổng Dịch Vụ Công Quốc Gia</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="tax-disclaimer" data-i18n-html="tx_dis">
+        <strong>⚠️ TUYÊN BỐ MIỄN TRỪ TRÁCH NHIỆM PHÁP LÝ:</strong> Website <strong>AffiNet VN</strong> <strong>chỉ cung
+          cấp thông tin tham khảo và dẫn hướng</strong> tới các văn bản pháp luật đang có hiệu lực cùng cổng kê khai
+        chính thức của Cơ quan Thuế. <strong>AffiNet VN KHÔNG thực hiện dịch vụ khai báo thuế hộ, KHÔNG làm đại lý thuế
+          và KHÔNG môi giới dịch vụ khai báo thuế.</strong> Cá nhân/KOL tự chịu trách nhiệm kê khai và quyết toán thuế
+        trực tiếp với Cơ quan Thuế hoặc đơn vị tư vấn thuế được cấp phép.
+      </div>
+    </div>
+  </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div style="display:flex;flex-wrap:wrap;align-items:center;gap:6px;">
+        <strong>AffiNet VN</strong>
+        <span style="background:#ecfdf5;color:#047857;border:1px solid #a7f3d0;padding:1px 7px;border-radius:999px;font-size:11.5px;font-weight:700;">v5.9</span>
+        <span>• Founder &amp; CEO:</span>
+        <a href="https://www.facebook.com/tranvantrieu.thestoneman" target="_blank" rel="noopener noreferrer" style="display:inline-flex;align-items:center;gap:4px;font-weight:700;color:#1877f2;text-decoration:none;background:#eff6ff;border:1px solid #bfdbfe;padding:1px 8px;border-radius:999px;font-size:12px;"><span>📘</span><span>Trần Văn Triều</span></a>
+      </div>
+      <div style="display:flex;gap:14px;">
+        <a href="/">Trang Chủ</a>
+        <a href="/privacy.html">Privacy Policy</a>
+        <span>&copy; 2026 AffiNet VN</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/js/tinh-thue.js" defer></script>
+</body>
+</html>

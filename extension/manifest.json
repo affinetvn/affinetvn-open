@@ -1,0 +1,52 @@
+{
+  "manifest_version": 3,
+  "name": "AffiNet VN — Tính Hoa Hồng Affiliate Thực Nhận (Shopee & TikTok Shop)",
+  "short_name": "AffiNet VN",
+  "version": "2.0.2",
+  "description": "Tính hoa hồng thực nhận sau phí MCN & thuế Affiliate 10% (NĐ 252/2026) cho Shopee & TikTok Shop, đọc CSV & tạo link 5 Sub-ID cục bộ.",
+  "permissions": [
+    "sidePanel",
+    "storage",
+    "activeTab",
+    "tabs"
+  ],
+  "host_permissions": [
+    "https://shopee.vn/*",
+    "https://*.shopee.vn/*",
+    "https://www.tiktok.com/*",
+    "https://shop.tiktok.com/*",
+    "https://*.tiktok.com/*"
+  ],
+  "action": {
+    "default_title": "Mở AffiNet VN v2.0 — Tính Hoa Hồng Thực Nhận",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "side_panel": {
+    "default_path": "sidepanel.html"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://shopee.vn/*",
+        "https://www.tiktok.com/*",
+        "https://shop.tiktok.com/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+# Secrets & Environment
+.env
+.env.*
+*.env
+*.pem
+*.key
+*secret*
+*token*
+*password*
+*smtp_pass*
+
+# Build & Media Artifacts
+dist/
+releases/
+*.zip
+*.mp4
+*.log
+__pycache__/
+.DS_Store
+Thumbs.db
+desktop.ini

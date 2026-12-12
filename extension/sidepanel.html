@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AffiNet VN — Tính Hoa Hồng Thực Nhận</title>
+  <link rel="stylesheet" href="sidepanel.css" />
+</head>
+<body>
+  <header class="top-bar">
+    <div class="brand">
+      <div class="brand-dot">%</div>
+      <div>
+        <h1>AffiNet VN</h1>
+        <span>Shopee &amp; TikTok Shop • Thực Nhận Sau Thuế 2026</span>
+      </div>
+    </div>
+    <span class="version-pill">v2.0</span>
+  </header>
+
+  <nav class="tabs tabs-5" role="tablist">
+    <button class="tab-btn active" data-tab="calc">💰 Tính HH</button>
+    <button class="tab-btn" data-tab="report">📊 Báo Cáo</button>
+    <button class="tab-btn" data-tab="links">🔗 Link</button>
+    <button class="tab-btn" data-tab="saved">⭐ Kèo (<span id="savedCount">0</span>)</button>
+    <button class="tab-btn" data-tab="settings">⚙️</button>
+  </nav>
+
+  <main>
+    <!-- TAB 1: NET COMMISSION CALCULATOR -->
+    <section class="panel active" id="tab-calc">
+      <div class="toolbar">
+        <button id="btnReadPage" class="btn btn-emerald btn-sm">⚡ Đọc từ trang Shopee / TikTok đang mở</button>
+      </div>
+      <div id="pageStatus" class="hint-text">Mở trang sản phẩm Shopee/TikTok rồi bấm nút trên, hoặc nhập giá trực tiếp bên dưới.</div>
+
+      <div class="card">
+        <div class="row-2">
+          <div class="field">
+            <label for="platform">Sàn TMĐT</label>
+            <select id="platform">
+              <option value="shopee">Shopee VN</option>
+              <option value="tiktok">TikTok Shop VN</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="price">Giá sản phẩm (VNĐ)</label>
+            <input type="number" id="price" value="480000" min="0" step="1000" />
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="productName">Tên sản phẩm (tuỳ chọn để lưu kèo)</label>
+          <input type="text" id="productName" placeholder="VD: Bàn xoay eo / Phụ kiện golf..." />
+        </div>
+
+        <div class="row-3">
+          <div class="field">
+            <label for="baseComm">% HH Sàn</label>
+            <input type="number" id="baseComm" value="5" min="0" max="100" step="0.1" />
+          </div>
+          <div class="field">
+            <label for="xtraComm">% HH Xtra/Shop</label>
+            <input type="number" id="xtraComm" value="7" min="0" max="100" step="0.1" />
+          </div>
+          <div class="field">
+            <label for="mcnFee">% Phí MCN</label>
+            <input type="number" id="mcnFee" value="0" min="0" max="100" step="0.5" />
+          </div>
+        </div>
+
+        <div class="row-2">
+          <div class="field">
+            <label for="capPerOrder">Trần HH / đơn (VNĐ, 0 = không giới hạn)</label>
+            <input type="number" id="capPerOrder" value="0" min="0" step="1000" />
+          </div>
+          <div class="field">
+            <label for="withdrawFee">Phí rút / khác (VNĐ/đơn)</label>
+            <input type="number" id="withdrawFee" value="0" min="0" step="500" />
+          </div>
+        </div>
+
+        <label class="toggle-row">
+          <input type="checkbox" id="applyTax" checked />
+          <span>Khấu trừ thuế <strong>10%</strong> (NĐ 252/2026/NĐ-CP) — tắt nếu doanh thu ≤ 1 tỷ (miễn theo NĐ 141/2026)</span>
+        </label>
+      </div>
+
+      <!-- RESULT CARD -->
+      <div class="result-hero">
+        <div class="result-label">THỰC NHẬN VỀ VÍ / 1 ĐƠN HÀNG</div>
+        <div class="result-main" id="resNet">56.736 đ</div>
+        <div class="result-sub" id="resEffectiveRate">Tỷ lệ thực nhận: 11,82% / giá bán</div>
+      </div>
+
+      <div class="card breakdown">
+        <div class="bk-row"><span>Hoa hồng gộp (<span id="bkTotalPct">12%</span>)</span><strong id="bkGross">57.600 đ</strong></div>
+        <div class="bk-row neg"><span>Trừ phí MCN (<span id="bkMcnPct">0%</span>)</span><strong id="bkMcn">-0 đ</strong></div>
+        <div class="bk-row neg"><span>Trừ thuế TNCN/GTGT (<span id="bkTaxPct">10%</span>)</span><strong id="bkTax">-864 đ</strong></div>
+        <div class="bk-row neg"><span>Trừ phí rút / khác</span><strong id="bkOther">-0 đ</strong></div>
+        <div class="bk-row total"><span>Thực nhận ròng / đơn</span><strong id="bkNet">56.736 đ</strong></div>
+      </div>
+
+      <div class="card">
+        <div class="card-title">📈 Dự phóng Thu nhập theo Sản lượng đơn</div>
+        <div class="proj-grid">
+          <div class="proj-box"><span>10 đơn</span><strong id="proj10">567.360 đ</strong></div>
+          <div class="proj-box"><span>50 đơn</span><strong id="proj50">2.836.800 đ</strong></div>
+          <div class="proj-box"><span>100 đơn</span><strong id="proj100">5.673.600 đ</strong></div>
+          <div class="proj-box"><span>500 đơn</span><strong id="proj500">28.368.000 đ</strong></div>
+        </div>
+      </div>
+
+      <div class="actions-row">
+        <button id="btnSaveDeal" class="btn btn-primary">⭐ Lưu vào Săn Kèo</button>
+        <button id="btnCopySummary" class="btn btn-outline">📋 Copy Bảng Tính</button>
+      </div>
+    </section>
+
+    <!-- TAB 1.5: CONVERSION REPORT CSV ANALYZER -->
+    <section class="panel" id="tab-report">
+      <div class="card">
+        <div class="card-title">📊 Phân tích Báo cáo Đơn Affiliate (Shopee &amp; TikTok CSV)</div>
+        <div class="hint-text" style="margin-bottom:8px;">Tải file <code>.csv</code> từ Shopee Affiliate (Conversion Report) hoặc TikTok Shop Affiliate rồi chọn vào đây — xử lý 100% cục bộ trên máy.</div>
+        <input type="file" id="csvFileInput" accept=".csv,text/csv" style="margin-bottom:8px;" />
+        <div class="row-2">
+          <div class="field">
+            <label for="repMcn">% Phí MCN áp dụng</label>
+            <input type="number" id="repMcn" value="0" min="0" max="100" step="0.5" />
+          </div>
+          <div class="field">
+            <label for="repTax">% Thuế khấu trừ</label>
+            <input type="number" id="repTax" value="10" min="0" max="20" step="0.1" />
+          </div>
+        </div>
+      </div>
+
+      <div id="reportResults" style="display:none;">
+        <div class="result-hero">
+          <div class="result-label">TỔNG THỰC NHẬN VỀ VÍ (SAU MCN &amp; THUẾ)</div>
+          <div class="result-main" id="repNetTotal">0 đ</div>
+          <div class="result-sub" id="repOrdersLine">0 đơn hợp lệ • 0 đơn huỷ/0đ</div>
+        </div>
+
+        <div class="card breakdown">
+          <div class="bk-row"><span>Tổng GMV hợp lệ</span><strong id="repGmv">0 đ</strong></div>
+          <div class="bk-row"><span>Tổng Hoa hồng gộp</span><strong id="repGross">0 đ</strong></div>
+          <div class="bk-row neg"><span>Trừ phí MCN</span><strong id="repMcnCut">-0 đ</strong></div>
+          <div class="bk-row neg"><span>Trừ thuế TNCN/GTGT</span><strong id="repTaxCut">-0 đ</strong></div>
+          <div class="bk-row total"><span>Thực nhận ròng</span><strong id="repNetRow">0 đ</strong></div>
+        </div>
+
+        <div class="card">
+          <div class="card-title">🏷️ Top Sub-ID / Kênh mang lại Hoa hồng</div>
+          <div id="repSubList" class="mini-list"></div>
+        </div>
+
+        <div class="card">
+          <div class="card-title">🏆 Top 5 Sản phẩm sinh lời nhất</div>
+          <div id="repTopProd" class="mini-list"></div>
+        </div>
+
+        <button id="btnExportReportCsv" class="btn btn-emerald" style="width:100%;">⬇️ Xuất Báo Cáo Thực Nhận (.csv)</button>
+      </div>
+    </section>
+
+    <!-- TAB 2: BULK LINK & 5 SUB-ID BUILDER -->
+    <section class="panel" id="tab-links">
+      <div class="card">
+        <div class="card-title">🔗 Tạo Link Hàng Loạt (100% Affiliate ID của bạn)</div>
+        <div class="field">
+          <label for="bulkUrls">Dán 1 hoặc nhiều link Shopee / TikTok (mỗi dòng 1 link)</label>
+          <textarea id="bulkUrls" rows="4" placeholder="https://shopee.vn/product/...&#10;https://shop.tiktok.com/..."></textarea>
+        </div>
+
+        <div class="field">
+          <label>Chọn nhanh Kênh (Sub-ID 1)</label>
+          <div class="chip-row">
+            <button type="button" class="chip" data-sub1="facebook">Facebook</button>
+            <button type="button" class="chip" data-sub1="tiktok">TikTok</button>
+            <button type="button" class="chip" data-sub1="zalo">Zalo</button>
+            <button type="button" class="chip" data-sub1="youtube">YouTube</button>
+            <button type="button" class="chip" data-sub1="biolink">BioLink</button>
+          </div>
+        </div>
+
+        <div class="row-2">
+          <div class="field"><label for="sub1">Sub-ID 1 (Kênh)</label><input id="sub1" placeholder="tiktok" /></div>
+          <div class="field"><label for="sub2">Sub-ID 2 (Chiến dịch)</label><input id="sub2" placeholder="review_thang12" /></div>
+        </div>
+        <div class="row-3">
+          <div class="field"><label for="sub3">Sub-ID 3</label><input id="sub3" placeholder="video01" /></div>
+          <div class="field"><label for="sub4">Sub-ID 4</label><input id="sub4" placeholder="" /></div>
+          <div class="field"><label for="sub5">Sub-ID 5</label><input id="sub5" placeholder="" /></div>
+        </div>
+
+        <div class="actions-row">
+          <button id="btnGenLinks" class="btn btn-emerald">⚡ Tạo Link Gắn Sub-ID</button>
+          <button id="btnUseCurrentUrl" class="btn btn-outline">➕ Lấy Link Tab Hiện Tại</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-title">Kết quả Link đã gắn tham số Sub-ID</div>
+        <textarea id="bulkOutput" rows="5" readonly placeholder="Kết quả sẽ hiện tại đây..."></textarea>
+        <div class="actions-row" style="margin-top:8px;">
+          <button id="btnCopyLinks" class="btn btn-primary">📋 Copy Tất Cả</button>
+          <button id="btnExportLinksCsv" class="btn btn-outline">⬇️ Xuất CSV</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 3: WATCHLIST / SAVED DEALS -->
+    <section class="panel" id="tab-saved">
+      <div class="toolbar-between">
+        <strong>Danh sách Sản phẩm Săn Kèo</strong>
+        <div style="display:flex;gap:6px;">
+          <button id="btnExportDealsCsv" class="btn btn-emerald btn-sm">⬇️ Xuất CSV</button>
+          <button id="btnClearDeals" class="btn btn-danger btn-sm">Xóa hết</button>
+        </div>
+      </div>
+      <div id="savedList" class="saved-list"></div>
+    </section>
+
+    <!-- TAB 4: SETTINGS & CHROME WEB STORE COMPLIANCE -->
+    <section class="panel" id="tab-settings">
+      <div class="card">
+        <div class="card-title">⚙️ Cấu hình Cá nhân (Lưu 100% cục bộ trên máy)</div>
+        <div class="field">
+          <label for="cfgAffId">Shopee Affiliate ID của bạn (utm_content / aff_id)</label>
+          <input id="cfgAffId" placeholder="VD: 17300012345" />
+        </div>
+        <div class="row-2">
+          <div class="field">
+            <label for="cfgDefaultMcn">% Phí MCN mặc định</label>
+            <input type="number" id="cfgDefaultMcn" value="0" min="0" max="100" step="0.5" />
+          </div>
+          <div class="field">
+            <label for="cfgTaxRate">% Thuế mặc định (2026)</label>
+            <input type="number" id="cfgTaxRate" value="10" min="0" max="20" step="0.1" />
+          </div>
+        </div>
+        <button id="btnSaveSettings" class="btn btn-primary" style="width:100%;">💾 Lưu Cài Đặt</button>
+      </div>
+
+      <div class="card compliance-box">
+        <div class="card-title">🎁 Đăng ký Shopee Affiliate (Cho người mới)</div>
+        <p style="margin:0 0 8px;font-size:11.5px;color:#cbd5e1;">
+          Chưa có tài khoản Shopee Affiliate? Đăng ký miễn phí qua link giới thiệu chính thức (Mã: <strong>KTEVDC7</strong> — <em>liên kết giới thiệu đối tác, miễn phí 100% cho người đăng ký</em>):
+        </p>
+        <a href="https://s.shopee.vn/2VttZSiElu" target="_blank" rel="noopener noreferrer" class="btn btn-emerald" style="display:block;text-align:center;text-decoration:none;margin-bottom:4px;">🚀 Đăng ký Shopee Affiliate (Mã KTEVDC7)</a>
+      </div>
+
+      <div class="card compliance-box">
+        <div class="card-title">🛡️ Cam kết Minh bạch &amp; Chuẩn Chrome Web Store</div>
+        <ul>
+          <li><strong>100% Affiliate ID của người dùng:</strong> Công cụ tuyệt đối KHÔNG chèn, KHÔNG thay thế và KHÔNG chiếm đoạt link affiliate hay cookie của bạn.</li>
+          <li><strong>100% Xử lý cục bộ (Local-First):</strong> Mọi dữ liệu cấu hình và danh sách sản phẩm lưu tại <code>chrome.storage.local</code> trên trình duyệt của bạn, không gửi ra máy chủ bên thứ ba.</li>
+          <li><strong>Chuẩn Manifest V3:</strong> Không chạy mã từ xa (Zero Remote Code), không quảng cáo rác.</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <div id="toast" class="toast"></div>
+  <script src="sidepanel.js"></script>
+</body>
+</html>

@@ -1,0 +1,812 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https:; media-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self';" />
+  <title>AffiNet VN v5.2 — App KOL &amp; Tạo Link Affiliate Minh Bạch (Shopee &amp; TikTok Shop)</title>
+  <meta name="description" content="Nền tảng Web & App điện thoại miễn phí 100% cho KOL/KOC Việt Nam: tạo link gắn 100% Affiliate ID, kho kèo 8 ngách ảnh thật, phân tích CSV cục bộ chuẩn thuế 10% (NĐ 252/2026) và tạo ảnh thành tích." />
+  <meta name="theme-color" content="#059669" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <link rel="manifest" href="/manifest.json" />
+  <link rel="icon" type="image/png" href="/icon-192.png" />
+  <link rel="apple-touch-icon" href="/icon-192.png" />
+  <meta property="og:title" content="AffiNet VN v5.2 — Kiếm Thu Nhập Affiliate Minh Bạch Trong 3 Phút" />
+  <meta property="og:description" content="Miễn phí 100% • Bảo mật cục bộ • Chuẩn thuế Affiliate 10% (NĐ 252/2026)." />
+  <meta property="og:image" content="https://affinetvn.com/og-cover.png" />
+  <meta property="og:url" content="https://affinetvn.com/" />
+  <style>
+    :root {
+      --bg: #f4f7fa;
+      --card: #ffffff;
+      --text: #0f172a;
+      --body: #334155;
+      --muted: #64748b;
+      --border: #dbe4ee;
+      --emerald: #059669;
+      --emerald-dk: #047857;
+      --blue: #0284c7;
+      --red: #dc2626;
+      --shadow: 0 4px 16px rgba(15, 23, 42, 0.05);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; background: var(--bg); color: var(--text); line-height: 1.5; }
+    .container { max-width: 1180px; margin: 0 auto; padding: 0 16px; }
+    a { color: var(--blue); }
+
+    /* Header */
+    header { position: sticky; top: 0; z-index: 600; background: rgba(255,255,255,0.96); backdrop-filter: blur(8px); border-bottom: 1px solid var(--border); }
+    .nav-inner { display: flex; align-items: center; justify-content: space-between; gap: 10px; min-height: 58px; flex-wrap: wrap; }
+    .brand { display: inline-flex; align-items: center; gap: 8px; text-decoration: none; color: var(--text); font-weight: 800; font-size: 18px; }
+    .brand-icon { width: 32px; height: 32px; border-radius: 9px; background: linear-gradient(135deg, #059669, #0284c7); color: #fff; display: inline-flex; align-items: center; justify-content: center; font-weight: 900; font-size: 16px; }
+    .header-actions { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; }
+    .lang-pill { display: inline-flex; background: #e2e8f0; border-radius: 999px; padding: 2px; }
+    .lang-pill button { border: none; background: transparent; padding: 4px 9px; border-radius: 999px; font-size: 11.5px; font-weight: 800; cursor: pointer; color: #475569; }
+    .lang-pill button.active { background: var(--emerald); color: #fff; }
+    .btn-a11y { background: #fff; border: 1.5px solid #cbd5e1; color: var(--text); border-radius: 9px; padding: 6px 10px; font-size: 12.5px; font-weight: 700; cursor: pointer; }
+    .btn-a11y:hover { border-color: var(--emerald); color: var(--emerald-dk); }
+
+    /* Support Dropdown */
+    .support-wrap { position: relative; }
+    .support-menu { display: none; position: absolute; right: 0; top: 42px; width: 220px; background: #fff; border: 1.5px solid #cbd5e1; border-radius: 14px; padding: 8px; box-shadow: 0 14px 34px rgba(15,23,42,0.16); z-index: 700; }
+    .support-menu.open { display: block; }
+    .support-item { display: flex; align-items: center; gap: 9px; padding: 9px 10px; border-radius: 9px; text-decoration: none; color: var(--text); font-size: 13px; font-weight: 700; }
+    .support-item:hover { background: #ecfdf5; color: var(--emerald-dk); }
+    .support-item.hi { background: #f0fdf4; color: var(--emerald-dk); margin-bottom: 3px; }
+
+    /* Buttons */
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 6px; padding: 9px 15px; border-radius: 10px; font-size: 13.5px; font-weight: 700; cursor: pointer; text-decoration: none; border: 1.5px solid transparent; transition: all 0.15s ease; }
+    .btn-emerald { background: var(--emerald); color: #fff; }
+    .btn-emerald:hover { background: var(--emerald-dk); }
+    .btn-gold { background: var(--blue); color: #fff; }
+    .btn-gold:hover { background: #0369a1; }
+    .btn-outline { background: #fff; color: var(--text); border-color: #cbd5e1; }
+    .btn-outline:hover { border-color: var(--emerald); color: var(--emerald-dk); }
+    .btn-dark { background: #0f172a; color: #fff; }
+    .btn-dark:hover { background: var(--emerald); }
+    .btn-xs { padding: 5px 9px; font-size: 12px; border-radius: 8px; }
+
+    /* Compact Hero */
+    .hero { background: linear-gradient(180deg, #ecfdf5 0%, #f4f7fa 100%); padding: 18px 0 12px; text-align: center; }
+    .role-switch { display: inline-flex; background: #fff; border: 1.5px solid #cbd5e1; border-radius: 999px; padding: 3px; gap: 4px; box-shadow: var(--shadow); margin-bottom: 10px; }
+    .role-btn { border: none; background: transparent; padding: 7px 14px; border-radius: 999px; font-size: 13px; font-weight: 800; color: #475569; cursor: pointer; }
+    .role-btn.active { background: var(--emerald); color: #fff; }
+    .badge { display: inline-block; background: #fff; border: 1px solid #a7f3d0; color: var(--emerald-dk); font-size: 11.5px; font-weight: 800; padding: 4px 12px; border-radius: 999px; margin-bottom: 8px; }
+    .hero h1 { margin: 0 0 6px; font-size: clamp(22px, 3.6vw, 34px); font-weight: 900; color: var(--text); line-height: 1.22; }
+    .hero p { margin: 0 auto; max-width: 760px; font-size: 14px; color: var(--body); }
+
+    /* Sticky 4-Tab Bar (Mobile-First) */
+    .main-tabs-wrap { position: sticky; top: 58px; z-index: 500; background: rgba(244,247,250,0.96); backdrop-filter: blur(8px); border-bottom: 1px solid var(--border); padding: 8px 0; }
+    .main-tabs { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+    .mtab-btn { background: #fff; border: 1.5px solid #cbd5e1; color: #334155; border-radius: 12px; padding: 10px 8px; font-size: 13.5px; font-weight: 800; cursor: pointer; transition: all 0.15s ease; text-align: center; }
+    .mtab-btn:hover { border-color: var(--emerald); color: var(--emerald-dk); }
+    .mtab-btn.active { background: var(--emerald); border-color: var(--emerald); color: #fff; box-shadow: 0 4px 12px rgba(5,150,105,0.24); }
+    .main-tab-panel { display: none; padding: 16px 0 10px; }
+    .main-tab-panel.active { display: block; }
+
+    /* Cards & Forms */
+    .panel-card { background: #fff; border: 1.5px solid var(--border); border-radius: 16px; padding: 18px; box-shadow: var(--shadow); }
+    .section-title { margin: 0 0 4px; font-size: 20px; font-weight: 800; color: var(--text); }
+    .section-sub { margin: 0 0 14px; font-size: 13.5px; color: var(--muted); }
+    .row-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 10px; }
+    @media(max-width:720px){ .row-2 { grid-template-columns: 1fr; } }
+    .field label { display: block; font-size: 12.5px; font-weight: 700; color: #334155; margin-bottom: 4px; }
+    .field input, .field select { width: 100%; padding: 9px 12px; border: 1.5px solid #cbd5e1; border-radius: 10px; font-size: 14px; color: var(--text); background: #fff; }
+    .field input:focus, .field select:focus { outline: none; border-color: var(--emerald); }
+    .id-inline { display: flex; gap: 7px; }
+    .subid-chips { display: flex; flex-wrap: wrap; gap: 7px; margin: 8px 0 10px; }
+    .subid-chip { background: #f8fafc; border: 1.5px solid #cbd5e1; border-radius: 999px; padding: 6px 12px; font-size: 12.5px; font-weight: 700; color: #334155; cursor: pointer; }
+    .subid-chip.active { background: var(--blue); border-color: var(--blue); color: #fff; }
+    .quick-out { background: #f8fafc; border: 1.5px dashed #94a3b8; border-radius: 10px; padding: 10px 12px; font-size: 13px; color: #0f172a; word-break: break-all; margin-bottom: 10px; font-family: ui-monospace, Consolas, monospace; }
+    .tip-box { margin-top: 12px; padding: 11px 14px; border-radius: 12px; background: #fffbeb; border: 1px solid #fde68a; font-size: 12.5px; line-height: 1.55; color: #78350f; }
+
+    /* Deals Tab: 5-Column Crisp Square Grid */
+    .kol-bar { background: #ecfdf5; border: 1px solid #a7f3d0; border-radius: 12px; padding: 10px 14px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 12px; }
+    .niche-bar { background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 12px; padding: 10px 12px; margin-bottom: 10px; }
+    .niche-checks { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
+    .niche-chk { background: #fff; border: 1.5px solid #cbd5e1; border-radius: 999px; padding: 4px 10px; font-size: 12px; font-weight: 700; color: #334155; cursor: pointer; }
+    .niche-chk.on { background: var(--blue); border-color: var(--blue); color: #fff; }
+    .cat-pills { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; }
+    .cat-pill { background: #fff; border: 1.5px solid #cbd5e1; border-radius: 999px; padding: 5px 11px; font-size: 12.5px; font-weight: 700; color: #334155; cursor: pointer; }
+    .cat-pill.active { background: var(--emerald); border-color: var(--emerald); color: #fff; }
+    .filter-row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; justify-content: space-between; margin-bottom: 12px; }
+    .filter-row input { flex: 1; min-width: 190px; padding: 8px 12px; border: 1.5px solid #cbd5e1; border-radius: 10px; font-size: 13.5px; }
+    .filter-row select { padding: 8px 10px; border: 1.5px solid #cbd5e1; border-radius: 10px; font-size: 13px; background: #fff; }
+    .status-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; font-size: 12.5px; color: #047857; background: #f0fdf4; border: 1px solid #bbf7d0; border-radius: 10px; padding: 7px 12px; margin-bottom: 12px; }
+    .status-dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: #10b981; margin-right: 5px; }
+    .status-dot-sm { width: 6px; height: 6px; margin-right: 0; }
+
+    .prod-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 13px; }
+    @media(max-width:1080px){ .prod-grid { grid-template-columns: repeat(3, 1fr); } }
+    @media(max-width:640px){ .prod-grid { grid-template-columns: repeat(2, 1fr); gap: 10px; } }
+    .prod-card { background: #fff; border: 1px solid #e2e8f0; border-radius: 14px; overflow: hidden; display: flex; flex-direction: column; transition: transform 0.15s, border-color 0.15s, box-shadow 0.15s; }
+    .prod-card:hover { border-color: #ef4444; transform: translateY(-2px); box-shadow: 0 10px 22px rgba(15,23,42,0.09); }
+    .prod-thumb { position: relative; width: 100%; aspect-ratio: 1 / 1; background: #f8fafc; overflow: hidden; }
+    .prod-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .pt-badge-cat { position: absolute; top: 7px; left: 7px; background: rgba(15,23,42,0.74); color: #fff; font-size: 10px; font-weight: 700; padding: 2px 7px; border-radius: 6px; }
+    .pt-badge-comm { position: absolute; top: 7px; right: 7px; background: #ef4444; color: #fff; font-size: 11px; font-weight: 800; padding: 2px 7px; border-radius: 6px; }
+    .pt-badge-comm.std { background: var(--emerald); }
+    .pt-strip-live { position: absolute; left: 0; right: 0; bottom: 0; background: rgba(15,23,42,0.76); color: #fff; font-size: 10.5px; font-weight: 600; padding: 3px 6px; display: flex; align-items: center; justify-content: center; gap: 5px; }
+    .prod-body { padding: 9px 10px 10px; display: flex; flex-direction: column; flex: 1; justify-content: space-between; gap: 6px; }
+    .prod-body h3 { margin: 0; font-size: 13px; line-height: 1.36; font-weight: 700; color: var(--text); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; min-height: 35px; }
+    .prod-price-row { display: flex; flex-direction: column; gap: 2px; }
+    .prod-price-red { color: var(--red); font-size: 15.5px; font-weight: 800; }
+    .prod-net-sub { color: var(--emerald-dk); font-size: 11px; font-weight: 700; background: #ecfdf5; padding: 2px 6px; border-radius: 5px; width: fit-content; }
+    .prod-actions { display: grid; grid-template-columns: 1fr 1fr auto auto; gap: 4px; }
+    .prod-actions .btn, .btn-save-cart { padding: 6px 4px; font-size: 11.5px; min-height: 31px; border-radius: 8px; }
+    .btn-save-cart { background: #fffbeb; color: #b45309; border: 1px solid #fcd34d; font-weight: 800; cursor: pointer; padding: 6px 8px; }
+    .btn-save-cart.saved { background: #f59e0b; color: #fff; border-color: #f59e0b; }
+
+    /* Dashboard Tab */
+    .dash-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+    .dash-tab { background: #fff; border: 1.5px solid #cbd5e1; color: #334155; border-radius: 10px; padding: 8px 13px; font-size: 13px; font-weight: 700; cursor: pointer; }
+    .dash-tab.active { background: var(--emerald); border-color: var(--emerald); color: #fff; }
+    .dash-panel { display: none; }
+    .dash-panel.active { display: block; }
+    .kpi-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin: 12px 0; }
+    @media(max-width:720px){ .kpi-grid { grid-template-columns: repeat(2, 1fr); } }
+    .kpi-card { background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 12px; padding: 11px 13px; }
+    .kpi-card.hi { background: #ecfdf5; border-color: #6ee7b7; }
+    .kpi-lbl { font-size: 11px; font-weight: 700; color: #64748b; text-transform: uppercase; }
+    .kpi-val { font-size: 19px; font-weight: 800; color: var(--text); margin-top: 3px; }
+    .kpi-card.hi .kpi-val { color: var(--emerald-dk); }
+    .csv-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; margin-top: 10px; }
+    .csv-col-title { font-weight: 800; font-size: 13.5px; color: var(--text); margin-bottom: 6px; }
+    .sub-bar-row { display: flex; align-items: center; gap: 8px; margin: 7px 0; font-size: 12.5px; }
+    .sub-bar-lbl { min-width: 96px; font-weight: 700; }
+    .sub-bar-track { flex: 1; height: 9px; background: #e2e8f0; border-radius: 999px; overflow: hidden; }
+    .sub-bar-fill { height: 100%; background: linear-gradient(90deg, #059669, #0284c7); border-radius: 999px; }
+    .sub-bar-val { color: var(--emerald-dk); white-space: nowrap; }
+    .csv-prod-row { display: flex; justify-content: space-between; gap: 8px; padding: 5px 0; border-bottom: 1px dashed #e2e8f0; font-size: 12.5px; }
+    .cart-item { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 9px 11px; border: 1px solid #e2e8f0; border-radius: 11px; margin-bottom: 7px; background: #f8fafc; flex-wrap: wrap; }
+    .cart-item-info { flex: 1; min-width: 180px; }
+    .cart-item-title { font-weight: 700; font-size: 13px; color: var(--text); }
+    .cart-item-meta { font-size: 12px; color: var(--emerald-dk); margin-top: 2px; }
+    .cart-item-url { font-size: 11.5px; color: var(--blue); word-break: break-all; }
+    .cart-item-btns { display: flex; gap: 6px; }
+    .empty-box { padding: 14px; background: #f8fafc; border-radius: 10px; color: #64748b; font-size: 13px; border: 1px solid #e2e8f0; }
+    .backup-bar { margin-top: 14px; padding: 12px 14px; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 12px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; }
+
+    /* Start 4 Steps Tab */
+    .steps-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-top: 12px; }
+    @media(max-width:920px){ .steps-grid { grid-template-columns: repeat(2, 1fr); } }
+    @media(max-width:560px){ .steps-grid { grid-template-columns: 1fr; } }
+    .step-card { background: #fff; border: 1.5px solid var(--border); border-radius: 14px; padding: 14px; display: flex; flex-direction: column; justify-content: space-between; gap: 10px; }
+    .step-num { display: inline-block; font-size: 11px; font-weight: 800; color: var(--emerald-dk); background: #ecfdf5; border: 1px solid #a7f3d0; padding: 2px 9px; border-radius: 999px; width: fit-content; }
+    .step-card h3 { margin: 5px 0 4px; font-size: 15px; color: var(--text); }
+    .step-card p { margin: 0; font-size: 12.5px; color: var(--body); }
+    .step-btns { display: flex; flex-wrap: wrap; gap: 6px; }
+
+    /* Trust Ribbon & Footer */
+    .trust-strip { background: #ecfdf5; border: 1px solid #a7f3d0; border-radius: 12px; padding: 8px 14px; display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 8px; font-size: 11.5px; color: #065f46; margin: 12px 0; text-align: center; }
+    .prod-thumb-link { display: block; text-decoration: none; color: inherit; cursor: pointer; }
+    .prod-title-link { display: block; text-decoration: none; color: inherit; cursor: pointer; }
+    .prod-title-link:hover h3 { color: var(--emerald-dk); }
+    .prod-buyer-trust { font-size: 10.5px; color: #047857; background: #f0fdf4; }
+    .prod-orig-price { font-size: 11.5px; color: #94a3b8; text-decoration: line-through; font-weight: 600; margin-left: 6px; }
+    .buyer-only { display: none !important; }
+    body.buyer-mode .buyer-only { display: inline-flex !important; }
+    body.buyer-mode .buyer-only-block { display: block !important; }
+    body.buyer-mode .mobile-tabbar { grid-template-columns: repeat(4, 1fr); }
+    .buyer-only-block { display: none !important; }
+    .buyer-deal-banner { background: linear-gradient(135deg, #fff7ed, #fef2f2); border: 1.5px solid #fed7aa; border-radius: 14px; padding: 12px 14px; margin-bottom: 12px; }
+    .buyer-deal-top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; }
+    .buyer-deal-title { font-size: 14px; font-weight: 800; color: #c2410c; display: flex; align-items: center; gap: 6px; }
+    .buyer-countdown { background: #dc2626; color: #fff; font-weight: 800; font-size: 12px; padding: 4px 10px; border-radius: 999px; letter-spacing: 0.4px; }
+    .slot-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 9px; }
+    .slot-chip { border: 1.5px solid #fdba74; background: #fff; color: #9a3412; border-radius: 999px; padding: 4px 11px; font-size: 12px; font-weight: 700; cursor: pointer; }
+    .slot-chip.active { background: #ea580c; color: #fff; border-color: #ea580c; }
+    .pt-strip-slot { position: absolute; left: 0; right: 0; bottom: 0; background: rgba(15, 23, 42, 0.84); color: #fef08a; font-size: 11px; font-weight: 800; padding: 4px 8px; display: flex; align-items: center; justify-content: center; gap: 5px; }
+    footer { border-top: 1px solid var(--border); background: #fff; padding: 14px 0; font-size: 12.5px; color: var(--muted); }
+    .footer-inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; padding-right: 150px; }
+
+    /* Modals */
+    .modal-bg { display: none; position: fixed; inset: 0; background: rgba(15,23,42,0.72); z-index: 9999; align-items: center; justify-content: center; padding: 14px; }
+    .modal-bg.open { display: flex; }
+    .modal-box { background: #fff; border-radius: 16px; max-width: 440px; width: 100%; overflow: hidden; box-shadow: 0 20px 50px rgba(0,0,0,0.35); max-height: 92vh; display: flex; flex-direction: column; }
+    .modal-hdr { display: flex; align-items: center; justify-content: space-between; padding: 11px 15px; background: #0f172a; color: #fff; font-size: 14px; font-weight: 800; }
+    .modal-close { background: transparent; border: none; color: #fff; font-size: 19px; cursor: pointer; }
+    .modal-body { padding: 14px 15px; overflow-y: auto; }
+    .modal-body video { width: 100%; max-height: 58vh; border-radius: 10px; background: #000; display: block; }
+    .vid-fallback { display: none; background: #f0fdf4; border: 1.5px solid #86efac; border-radius: 10px; padding: 12px; font-size: 13px; color: #14532d; }
+    .vid-fb-hdr { font-weight: 800; color: var(--emerald-dk); margin-bottom: 6px; }
+    .vid-fb-line { margin: 4px 0; }
+    .ach-canvas-wrap { text-align: center; background: #0f172a; border-radius: 12px; padding: 8px; margin-bottom: 10px; }
+    #achCanvas { max-height: 52vh; width: auto; max-width: 100%; border-radius: 8px; display: inline-block; }
+
+    /* Floating Bot Button & Mobile Bottom Nav */
+    .fab-wrap { position: fixed; right: 14px; bottom: 72px; z-index: 900; }
+    @media(min-width:769px){ .fab-wrap { bottom: 18px; } }
+    .fab-btn { background: linear-gradient(135deg, #059669, #0284c7); color: #fff; border-radius: 999px; padding: 9px 14px; font-size: 12.5px; font-weight: 800; box-shadow: 0 8px 22px rgba(5,150,105,0.34); text-decoration: none; display: inline-flex; align-items: center; gap: 6px; }
+    .mobile-tabbar { display: none; position: fixed; left: 0; right: 0; bottom: 0; z-index: 800; background: #fff; border-top: 1px solid #cbd5e1; grid-template-columns: repeat(5, 1fr); padding: 5px 4px env(safe-area-inset-bottom, 6px); }
+    .mobile-tabbar button { border: none; background: transparent; padding: 5px 2px; font-size: 11px; font-weight: 700; color: #475569; cursor: pointer; display: flex; flex-direction: column; align-items: center; gap: 2px; }
+    .mobile-tabbar button.active { color: var(--emerald-dk); }
+    @media(max-width:768px){
+      .mobile-tabbar { display: grid; }
+      body { padding-bottom: 66px; }
+      .main-tabs { gap: 5px; }
+      .mtab-btn { font-size: 12px; padding: 8px 4px; }
+      .footer-inner { padding-right: 0; }
+      .hide-sm { display: none !important; }
+    }
+
+    /* Role Mode & Large Text Mode */
+    body.buyer-mode .kol-only { display: none !important; }
+    body.buyer-mode .prod-actions { grid-template-columns: 1fr 1fr auto; }
+    body.large-mode { font-size: 17px; }
+    body.large-mode .prod-grid { grid-template-columns: repeat(3, 1fr); }
+    body.large-mode .prod-body h3 { font-size: 15.5px; }
+    @media(max-width:760px){ body.large-mode .prod-grid { grid-template-columns: 1fr; } }
+
+    /* Animated 35s Step-by-Step Visual Guide inside Video Modal */
+    @keyframes stepIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes progRun { from { width: 0%; } to { width: 100%; } }
+    .anim-guide-hdr { margin-bottom: 10px; }
+    .anim-pill { display: inline-block; background: #059669; color: #fff; font-size: 11px; font-weight: 800; padding: 3px 10px; border-radius: 999px; margin-bottom: 7px; }
+    .anim-prog-track { width: 100%; height: 5px; background: #d1fae5; border-radius: 999px; overflow: hidden; }
+    .anim-prog-fill { height: 100%; background: linear-gradient(90deg, #059669, #0284c7); border-radius: 999px; animation: progRun 35s linear forwards; }
+    .anim-steps { display: flex; flex-direction: column; gap: 8px; }
+    .anim-step-card { display: flex; align-items: flex-start; gap: 10px; background: #fff; border: 1.5px solid #a7f3d0; border-radius: 12px; padding: 10px 12px; opacity: 0; animation: stepIn 0.45s ease forwards; }
+    .anim-d1 { animation-delay: 0.08s; }
+    .anim-d2 { animation-delay: 0.35s; }
+    .anim-d3 { animation-delay: 0.65s; }
+    .anim-step-ico { width: 34px; height: 34px; border-radius: 10px; background: #ecfdf5; display: flex; align-items: center; justify-content: center; font-size: 18px; flex-shrink: 0; }
+    .anim-step-t { font-weight: 800; font-size: 13.5px; color: #0f172a; margin-bottom: 2px; }
+    .anim-step-d { font-size: 12.5px; color: #334155; line-height: 1.45; }
+
+    /* Pro Studio (v7.0 Coming Soon) — Clean & Compact */
+    .mtab-pro { border-color: #fde68a !important; background: #fffbeb !important; color: #92400e !important; }
+    .mtab-pro.active { background: linear-gradient(135deg, #0f172a, #1e3a5f) !important; border-color: #0f172a !important; color: #fde68a !important; }
+    .pro-mini-tag { display: inline-block; font-size: 9.5px; font-weight: 800; background: #f59e0b; color: #fff; padding: 1px 5px; border-radius: 999px; margin-left: 4px; vertical-align: middle; }
+    .pro-banner { background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%); color: #fff; border-radius: 14px; padding: 16px 18px; margin-bottom: 14px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; }
+    .pro-banner-pill { display: inline-block; background: rgba(251, 191, 36, 0.18); color: #fde68a; border: 1px solid rgba(251, 191, 36, 0.45); font-size: 11px; font-weight: 800; padding: 3px 10px; border-radius: 999px; margin-bottom: 6px; }
+    .pro-banner h2 { margin: 0 0 4px; font-size: 18px; color: #fff; }
+    .pro-banner p { margin: 0; font-size: 13px; color: #cbd5e1; max-width: 680px; }
+    .pro-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
+    @media(max-width:700px){ .pro-grid { grid-template-columns: 1fr; } }
+    .pro-card { background: #fff; border: 1.5px solid #e2e8f0; border-radius: 14px; padding: 15px 16px; display: flex; flex-direction: column; justify-content: space-between; gap: 10px; transition: border-color 0.15s ease; }
+    .pro-card:hover { border-color: #f59e0b; }
+    .pro-card-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+    .pro-ico { width: 38px; height: 38px; border-radius: 10px; background: #fffbeb; border: 1px solid #fde68a; display: inline-flex; align-items: center; justify-content: center; font-size: 20px; }
+    .pro-status { font-size: 11px; font-weight: 800; color: #b45309; background: #fef3c7; border: 1px solid #fde68a; padding: 2px 9px; border-radius: 999px; }
+    .pro-card h3 { margin: 6px 0 4px; font-size: 15px; color: var(--text); }
+    .pro-card p { margin: 0; font-size: 12.5px; color: var(--body); line-height: 1.5; }
+    .pro-cta-bar { margin-top: 14px; background: #f8fafc; border: 1.5px solid #cbd5e1; border-radius: 12px; padding: 12px 15px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; }
+    .pro-cta-bar span { font-size: 13px; color: #334155; font-weight: 600; }
+
+    /* Voucher Hub (v6.1.2) */
+    .vch-guide { background: linear-gradient(135deg, #ecfdf5, #eff6ff); border: 1.5px solid #a7f3d0; border-radius: 12px; padding: 11px 14px; margin-bottom: 12px; font-size: 12.5px; color: #065f46; line-height: 1.55; }
+    .vch-toolbar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 10px; }
+    .vch-toolbar input { flex: 1; min-width: 210px; padding: 8px 12px; border: 1.5px solid #cbd5e1; border-radius: 10px; font-size: 13px; }
+    .vch-filters { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
+    .vch-chip { border: 1.5px solid #cbd5e1; background: #fff; color: #334155; border-radius: 999px; padding: 4px 11px; font-size: 12px; font-weight: 700; cursor: pointer; }
+    .vch-chip.active { background: var(--emerald); color: #fff; border-color: var(--emerald); }
+    .vch-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 11px; }
+    @media(max-width:740px){ .vch-grid { grid-template-columns: 1fr; } }
+    .vch-card { background: #fff; border: 1.5px dashed #f59e0b; border-radius: 13px; padding: 13px 14px; display: flex; flex-direction: column; justify-content: space-between; gap: 9px; }
+    .vch-card:hover { border-style: solid; border-color: #ea580c; }
+    .vch-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; }
+    .vch-shop { font-size: 12px; font-weight: 800; color: #c2410c; background: #fff7ed; border: 1px solid #fed7aa; padding: 2px 8px; border-radius: 999px; }
+    .vch-exp { font-size: 11px; font-weight: 700; color: #64748b; white-space: nowrap; }
+    .vch-desc { font-size: 13.5px; font-weight: 700; color: var(--text); line-height: 1.4; }
+    .vch-foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; padding-top: 7px; border-top: 1px dashed #e2e8f0; }
+    .vch-code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 13px; font-weight: 800; color: #047857; background: #ecfdf5; border: 1px solid #6ee7b7; padding: 4px 10px; border-radius: 8px; letter-spacing: 0.5px; }
+    .vch-btns { display: flex; gap: 6px; flex-wrap: wrap; }
+    .prod-app-hint { display: inline-block; font-size: 10.5px; font-weight: 700; color: #0369a1; background: #f0f9ff; border: 1px solid #bae6fd; padding: 2px 6px; border-radius: 6px; margin-top: 3px; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container nav-inner">
+      <a href="/" class="brand"><span class="brand-icon">%</span><span>AffiNet VN</span></a>
+      <div class="header-actions">
+        <a href="/tinh-thue.html" class="btn-a11y hide-sm" style="text-decoration:none;" data-i18n="hdr_tax">🧮 Tính Lãi &amp; Thuế</a>
+        <div class="lang-pill" role="group" aria-label="Language">
+          <button type="button" id="langVi" class="active">VI</button>
+          <button type="button" id="langEn">EN</button>
+        </div>
+        <div class="support-wrap">
+          <button type="button" id="btnSupportMenu" class="btn-a11y" data-i18n="btn_support">💬 Hỗ trợ ▾</button>
+          <div class="support-menu" id="supportMenu" role="menu">
+            <a href="#" class="support-item hi" data-video="v0"><span>🎬</span><span data-i18n="sup_videos">5 Video AI Hướng Dẫn</span></a>
+            <a href="https://t.me/TheStoneMan_bot" target="_blank" rel="noopener noreferrer" class="support-item hi"><span>🤖</span><span data-i18n="sup_bot">Bot Trợ Lý 24/7</span></a>
+            <a href="https://t.me/+rJmQoN_qnAk1NmU1" target="_blank" rel="noopener noreferrer" class="support-item"><span>✈️</span><span data-i18n="sup_tg_grp">Nhóm Telegram KOL</span></a>
+          </div>
+        </div>
+        <button type="button" id="btnLargeMode" class="btn-a11y" data-i18n="btn_large">A+ Chữ To</button>
+        <button type="button" id="btnInstallApp" class="btn btn-outline hide-sm" style="padding:6px 10px;font-size:12.5px;" data-i18n="btn_install">📲 Cài App</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <div class="role-switch" role="group" aria-label="Chọn chế độ">
+        <button type="button" id="roleKol" class="role-btn active" data-i18n="role_kol">💼 Tôi là KOL / Muốn Kiếm Tiền</button>
+        <button type="button" id="roleBuyer" class="role-btn" data-i18n="role_buyer">🛒 Tôi Chỉ Muốn Mua Hàng</button>
+      </div>
+      <div><span class="badge" data-i18n="hero_badge">✨ MIỄN PHÍ 100% • BẢO MẬT CỤC BỘ • CHUẨN THUẾ 10% (NĐ 252/2026)</span></div>
+      <h1 data-i18n="hero_h1">Kiếm Thu Nhập Affiliate Minh Bạch Trong 3 Phút</h1>
+      <p data-i18n="hero_sub">Công cụ Web &amp; App Điện thoại dành cho mọi tầng lớp (Golfer, HLV, Nội trợ, Tài xế, Sinh viên, 40–50+ tuổi): tự gắn 100% Affiliate ID của bạn, tính sẵn thực nhận sau thuế 10% và bảo mật cục bộ tuyệt đối.</p>
+    </div>
+  </section>
+
+  <!-- Sticky 4-Tab Mobile-First Bar -->
+  <div class="main-tabs-wrap" id="mainTabBar">
+    <div class="container">
+      <div class="main-tabs" role="tablist">
+        <button type="button" class="mtab-btn kol-only" data-mtab="link" data-i18n="tab_link">🔗 Tạo Link</button>
+        <button type="button" class="mtab-btn" data-mtab="deals" data-buyer-view="all" data-i18n="tab_deals">🛍️ Kho Kèo</button>
+        <button type="button" class="mtab-btn buyer-only" data-mtab="deals" data-buyer-view="discount" data-i18n="tab_discount">🔥 Deal Giảm Giá</button>
+        <button type="button" class="mtab-btn buyer-only" data-mtab="deals" data-buyer-view="upcoming" data-i18n="tab_upcoming">⏰ Deal Chờ Chốt</button>
+        <button type="button" class="mtab-btn" data-mtab="vouchers" data-i18n="tab_vouchers">🎟️ Kho Voucher</button>
+        <button type="button" class="mtab-btn kol-only" data-mtab="dash" data-i18n="tab_dash">📊 Dashboard</button>
+        <button type="button" class="mtab-btn kol-only" data-mtab="start" data-i18n="tab_start">🚀 Bắt Đầu</button>
+        <button type="button" class="mtab-btn kol-only mtab-pro" data-mtab="pro"><span data-i18n="tab_pro">✨ Pro Studio</span><span class="pro-mini-tag">v7</span></button>
+      </div>
+    </div>
+  </div>
+
+  <main class="container">
+    <!-- TAB 1: TẠO LINK 1 CHẠM -->
+    <section class="main-tab-panel kol-only" id="panel-link">
+      <div class="panel-card">
+        <h2 class="section-title" data-i18n="ql_title">📲 Tạo Link &amp; Gửi Zalo / Facebook 1 Chạm</h2>
+        <p class="section-sub" data-i18n="ql_sub">Dán bất kỳ link sản phẩm Shopee nào → tự gắn 100% Affiliate ID của bạn (tự bung link rút gọn s.shopee.vn) và gửi trong 3 giây.</p>
+        <div class="row-2">
+          <div class="field">
+            <label for="qUrl" data-i18n="ql_l1">1. Dán link sản phẩm Shopee / TikTok Shop</label>
+            <input type="url" id="qUrl" placeholder="Ví dụ: https://shopee.vn/product/..." />
+          </div>
+          <div class="field">
+            <label for="qAffId" data-i18n="ql_l2">2. Affiliate ID của bạn (4–30 ký tự, chỉ nhập 1 lần)</label>
+            <div class="id-inline">
+              <input type="text" id="qAffId" placeholder="VD: 17300012345" maxlength="30" />
+              <button type="button" id="btnSaveQuickId" class="btn btn-emerald" style="white-space:nowrap;" data-i18n="kol_save">Lưu ID</button>
+            </div>
+          </div>
+        </div>
+        <div id="idStatusMsg" style="font-size:12.5px;font-weight:700;margin-bottom:8px;display:none;"></div>
+        <div style="font-size:12.5px;font-weight:700;color:#475569;" data-i18n="ql_l3">3. Chọn nguồn chia sẻ (Sub-ID theo dõi kênh ra đơn):</div>
+        <div class="subid-chips">
+          <button type="button" class="subid-chip active" data-sub="zalo_khach" data-i18n="sub_zalo">💬 Zalo Khách</button>
+          <button type="button" class="subid-chip" data-sub="fb_reel">🎬 Facebook Reels</button>
+          <button type="button" class="subid-chip" data-sub="tiktok_bio">🎵 TikTok</button>
+          <button type="button" class="subid-chip" data-sub="hoi_golf" data-i18n="sub_golf">⛳ Nhóm Golf</button>
+          <button type="button" class="subid-chip" data-sub="van_phong" data-i18n="sub_office">💼 Văn phòng</button>
+        </div>
+        <div class="quick-out" id="qOut">👉 Dán link sản phẩm ở ô trên để hệ thống tạo link chia sẻ minh bạch của riêng bạn...</div>
+        <div style="display:flex;flex-wrap:wrap;gap:10px;">
+          <button type="button" id="btnQuickCopy" class="btn btn-emerald" style="flex:1;min-width:160px;" data-i18n="ql_copy">📋 Copy Link Của Tôi</button>
+          <button type="button" id="btnQuickShare" class="btn btn-gold" style="flex:1;min-width:160px;" data-i18n="ql_share">📤 Gửi Zalo / Facebook Ngay</button>
+        </div>
+        <div class="tip-box" data-i18n="ql_tip">
+          📌 Mẹo 4 bước chống mất hoa hồng Shopee: B1: Xóa SP cũ khỏi giỏ Shopee → B2: Đóng app rồi bấm link Affiliate mới tạo → B3: Thêm lại vào giỏ &amp; đặt hàng → B4: Không xem Shopee Live / Video trước khi đặt (lỡ xem: vào Tôi → Cài đặt → Giới thiệu → Xóa bộ nhớ đệm 2 lần rồi bấm lại link). 💡 Liên kết Facebook Reels trên Shopee Affiliate để nhận mức hoa hồng cơ bản cao hơn!
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 2: KHO KÈO 8 NGÁCH -->
+    <section class="main-tab-panel" id="panel-deals">
+      <div class="panel-card">
+        <h2 class="section-title" id="dealsHeading" data-i18n="sh_t">🛍️ Kho Kèo 8 Ngách — 100% Ảnh Thật &amp; Link Sạch</h2>
+
+        <!-- Buyer Deal Banner (Deal Giảm Giá & Deal Chờ Chốt Khung Giờ Shopee) -->
+        <div class="buyer-deal-banner buyer-only-block" id="buyerDealBanner">
+          <div class="buyer-deal-top">
+            <div class="buyer-deal-title" id="buyerBannerTitle">🔥 Deal Đang Giảm Giá Trên Shopee — So Sánh Giá Niêm Yết &amp; Giá Giảm</div>
+            <span class="buyer-countdown" id="buyerCountdown">⏱️ Sắp tới khung giờ săn deal...</span>
+          </div>
+          <div class="slot-chips" id="buyerSlotChips">
+            <button type="button" class="slot-chip active" data-slot="all" data-i18n="slot_all">⚡ Tất cả khung giờ</button>
+            <button type="button" class="slot-chip" data-slot="00:00">🌙 00:00</button>
+            <button type="button" class="slot-chip" data-slot="09:00">☀️ 09:00</button>
+            <button type="button" class="slot-chip" data-slot="12:00">🕛 12:00</button>
+            <button type="button" class="slot-chip" data-slot="15:00">🌤️ 15:00</button>
+            <button type="button" class="slot-chip" data-slot="18:00">🌆 18:00</button>
+            <button type="button" class="slot-chip" data-slot="21:00">🌃 21:00</button>
+          </div>
+          <div style="font-size:11.5px;color:#7c2d12;margin-top:7px;" data-i18n="buyer_slot_tip">💡 Giá hiển thị là giá tham khảo từ Shopee. Giá chốt thực tế tùy phân loại &amp; Ví Voucher từng tài khoản — mở trên App điện thoại thường rẻ hơn PC!</div>
+        </div>
+        <div class="kol-bar kol-only">
+          <div style="font-size:13px;color:#065f46;" data-i18n="kol_bar_txt">🔗 Chế độ KOL Minh Bạch: Nhập Shopee Aff ID để nút Mua / Link / Zalo tự gắn 100% mã của bạn.</div>
+          <div style="display:flex;gap:6px;align-items:center;">
+            <input id="kolAffId" placeholder="Shopee Aff ID (4–30 ký tự)" maxlength="30" style="padding:7px 10px;border:1.5px solid #a7f3d0;border-radius:9px;font-size:13px;width:190px;" />
+            <button type="button" id="btnSaveKolId" class="btn btn-emerald btn-xs" data-i18n="kol_save">Lưu ID</button>
+          </div>
+        </div>
+
+        <div class="niche-bar kol-only">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">
+            <strong style="font-size:12.5px;color:#0369a1;" data-i18n="niche_title">🎯 Gu Ngách Của Tôi (tự nhớ trên máy):</strong>
+            <button type="button" id="btnResetNiches" class="btn btn-outline btn-xs" data-i18n="niche_reset">Hiện tất cả</button>
+          </div>
+          <div class="niche-checks">
+            <button type="button" class="niche-chk" data-mycat="golf">⛳ <span data-i18n="cat_golf">Golf</span></button>
+            <button type="button" class="niche-chk" data-mycat="pickleball">🏓 <span data-i18n="cat_pickleball">Pickleball</span></button>
+            <button type="button" class="niche-chk" data-mycat="football">⚽ <span data-i18n="cat_football">Bóng đá</span></button>
+            <button type="button" class="niche-chk" data-mycat="home">🏡 <span data-i18n="cat_home">Gia dụng</span></button>
+            <button type="button" class="niche-chk" data-mycat="auto">🚗 <span data-i18n="cat_auto">Ô tô</span></button>
+            <button type="button" class="niche-chk" data-mycat="cosmetics">💄 <span data-i18n="cat_cosmetics">Làm đẹp</span></button>
+            <button type="button" class="niche-chk" data-mycat="fashion">👗 <span data-i18n="cat_fashion">Thời trang</span></button>
+            <button type="button" class="niche-chk" data-mycat="tools">⚡ <span data-i18n="cat_tools">Công nghệ</span></button>
+          </div>
+        </div>
+
+        <div class="cat-pills">
+          <button type="button" class="cat-pill active" data-cat="all"><span data-i18n="cat_all">Tất cả</span> (<span id="cntAll">16</span>)</button>
+          <button type="button" class="cat-pill" data-cat="golf">⛳ <span data-i18n="cat_golf">Golf</span> (<span id="cnt_golf">2</span>)</button>
+          <button type="button" class="cat-pill" data-cat="home">🏡 <span data-i18n="cat_home">Gia dụng</span> (<span id="cnt_home">2</span>)</button>
+          <button type="button" class="cat-pill" data-cat="auto">🚗 <span data-i18n="cat_auto">Ô tô</span> (<span id="cnt_auto">2</span>)</button>
+          <button type="button" class="cat-pill" data-cat="pickleball">🏓 <span data-i18n="cat_pickleball">Pickleball</span> (<span id="cnt_pickleball">2</span>)</button>
+          <button type="button" class="cat-pill" data-cat="fashion">👗 <span data-i18n="cat_fashion">Thời trang</span> (<span id="cnt_fashion">2</span>)</button>
+          <button type="button" class="cat-pill" data-cat="tools">⚡ <span data-i18n="cat_tools">Công nghệ</span> (<span id="cnt_tools">2</span>)</button>
+          <button type="button" class="cat-pill" data-cat="cosmetics">💄 <span data-i18n="cat_cosmetics">Làm đẹp</span> (<span id="cnt_cosmetics">2</span>)</button>
+          <button type="button" class="cat-pill" data-cat="football">⚽ <span data-i18n="cat_football">Bóng đá</span> (<span id="cnt_football">2</span>)</button>
+        </div>
+
+        <div class="filter-row">
+          <input type="search" id="catSearch" placeholder="🔍 Tìm tên sản phẩm (ví dụ: putting, sạc nhanh, cây lau nhà...)" />
+          <select id="catSort">
+            <option value="net_desc">💰 Tiền thực nhận cao nhất</option>
+            <option value="comm_desc">🔥 % Hoa hồng cao nhất</option>
+            <option value="price_asc">⬆️ Giá thấp → cao</option>
+            <option value="price_desc">⬇️ Giá cao → thấp</option>
+          </select>
+        </div>
+
+        <div class="status-bar">
+          <div><span class="status-dot"></span><strong id="statusLiveCount">Đã sẵn sàng • 16 sản phẩm</strong> • <span id="statusTimeAgo">Vừa cập nhật</span></div>
+          <button type="button" id="btnRefreshCatalog" class="btn btn-outline btn-xs" data-i18n="sh_ref">🔄 Cập nhật</button>
+        </div>
+
+        <div class="prod-grid" id="prodGrid"></div>
+        <div id="loadMoreWrap" style="text-align:center;margin-top:14px;display:none;">
+          <button type="button" id="btnLoadMore" class="btn btn-outline">👇 Xem thêm sản phẩm</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 3: DASHBOARD & THUẾ 10% -->
+    <section class="main-tab-panel kol-only" id="panel-dash">
+      <div class="panel-card">
+        <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px;">
+          <div>
+            <h2 class="section-title" data-i18n="db_t">📊 Dashboard Cá Nhân &amp; Thuế 10% (100% Cục Bộ)</h2>
+            <p class="section-sub" style="margin-bottom:0;" data-i18n="db_sub">Toàn bộ dữ liệu chỉ lưu trên trình duyệt của bạn — không bao giờ gửi lên máy chủ.</p>
+          </div>
+          <a href="/tinh-thue.html" class="btn btn-outline btn-xs" data-i18n="db_tax_btn">🧮 Máy Tính Đơn &amp; Văn Bản Thuế 2026 →</a>
+        </div>
+
+        <div class="dash-tabs" role="tablist">
+          <button type="button" class="dash-tab active" data-dtab="csv" data-i18n="dt_csv">📈 Thống Kê CSV &amp; Ảnh Thành Tích</button>
+          <button type="button" class="dash-tab" data-dtab="cart"><span data-i18n="dt_cart">🛒 Giỏ Kèo</span> (<span id="cartCountBadge">0</span>)</button>
+          <button type="button" class="dash-tab" data-dtab="hist"><span data-i18n="dt_hist">📜 Lịch Sử Link</span> (<span id="histCountBadge">0</span>)</button>
+        </div>
+
+        <!-- CSV & Viral Achievement Card -->
+        <div class="dash-panel active" id="dpanel-csv">
+          <div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;margin-bottom:8px;">
+            <span style="font-size:13px;color:#334155;" data-i18n="csv_hint">Thả file .CSV từ Shopee / TikTok Shop để xem thực nhận sau thuế 10% (NĐ 252/2026):</span>
+            <div style="display:flex;flex-wrap:wrap;gap:7px;">
+              <label class="btn btn-emerald btn-xs" style="cursor:pointer;"><span data-i18n="csv_choose">📂 Chọn File CSV</span><input type="file" id="csvFileInput" accept=".csv,text/csv" style="display:none;" /></label>
+              <button type="button" id="btnDemoCsv" class="btn btn-gold btn-xs" data-i18n="csv_demo">🧪 Dữ Liệu Mẫu</button>
+              <button type="button" id="btnOpenAchCard" class="btn btn-dark btn-xs" data-i18n="csv_card">🎨 Tạo Ảnh Khoe Thành Tích</button>
+            </div>
+          </div>
+          <div class="kpi-grid">
+            <div class="kpi-card"><div class="kpi-lbl" data-i18n="kpi_orders">Tổng Đơn Hàng</div><div class="kpi-val" id="kpiOrders">0</div></div>
+            <div class="kpi-card"><div class="kpi-lbl" data-i18n="kpi_gmv">Tổng Doanh Số</div><div class="kpi-val" id="kpiGmv">0 đ</div></div>
+            <div class="kpi-card"><div class="kpi-lbl" data-i18n="kpi_gross">Hoa Hồng Gộp</div><div class="kpi-val" id="kpiGross">0 đ</div></div>
+            <div class="kpi-card hi"><div class="kpi-lbl" data-i18n="kpi_net">Thực Nhận Sau Thuế 10%</div><div class="kpi-val" id="kpiNet">0 đ</div></div>
+          </div>
+          <div id="csvBreakdown" class="empty-box" data-i18n="csv_empty">Chọn file CSV của bạn hoặc bấm 🧪 Dữ Liệu Mẫu, sau đó bấm 🎨 Tạo Ảnh Khoe Thành Tích để xuất ảnh 9:16 đẹp mắt!</div>
+        </div>
+
+        <!-- My Cart -->
+        <div class="dash-panel" id="dpanel-cart">
+          <div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;margin-bottom:10px;">
+            <span style="font-size:13px;color:#334155;" data-i18n="cart_hint">Danh sách kèo ruột bạn đã gắn dấu ☆ ở Tab Kho Kèo:</span>
+            <div style="display:flex;gap:7px;">
+              <button type="button" id="btnCopyAllCart" class="btn btn-emerald btn-xs" data-i18n="cart_copy">📋 Copy Cả Danh Sách (Gắn ID Bạn)</button>
+              <button type="button" id="btnClearCart" class="btn btn-outline btn-xs" data-i18n="cart_clear">🗑️ Xóa Giỏ</button>
+            </div>
+          </div>
+          <div id="myCartList"></div>
+        </div>
+
+        <!-- Link History -->
+        <div class="dash-panel" id="dpanel-hist">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:10px;">
+            <span style="font-size:13px;color:#334155;" data-i18n="hist_hint">20 link gần nhất bạn đã tạo:</span>
+            <button type="button" id="btnClearHist" class="btn btn-outline btn-xs" data-i18n="hist_clear">🗑️ Xóa Lịch Sử</button>
+          </div>
+          <div id="linkHistList"></div>
+        </div>
+
+        <!-- Local JSON Backup & Restore -->
+        <div class="backup-bar">
+          <div style="font-size:12.5px;color:#334155;" data-i18n="backup_desc">💾 Sao lưu &amp; Khôi phục dữ liệu cá nhân (Không cần Server): Lưu Affiliate ID, Giỏ kèo, Gu ngách &amp; Lịch sử link sang máy mới trong 1 chạm.</div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;">
+            <button type="button" id="btnExportBackup" class="btn btn-outline btn-xs" data-i18n="backup_exp">📥 Xuất sao lưu (.json)</button>
+            <label class="btn btn-outline btn-xs" style="cursor:pointer;"><span data-i18n="backup_imp">📤 Khôi phục dữ liệu (.json)</span><input type="file" id="restoreBackupInput" accept=".json,application/json" style="display:none;" /></label>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 4: BẮT ĐẦU 4 BƯỚC (CHO NGƯỜI MỚI 100%) -->
+    <section class="main-tab-panel kol-only" id="panel-start">
+      <div class="panel-card">
+        <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;">
+          <div>
+            <h2 class="section-title" data-i18n="st_t">🎬 Người Mới 100%? Bắt Đầu 4 Bước Trong 3 Phút</h2>
+            <p class="section-sub" style="margin-bottom:0;" data-i18n="st_sub">Xem mỗi video AI ngắn 35 giây và bấm làm theo từng nút ngay trên website:</p>
+          </div>
+          <button type="button" class="btn btn-gold btn-xs" data-video="v0" data-i18n="st_v0">▶ Xem 35s: Giá Trị &amp; Bảo Mật 100%</button>
+        </div>
+
+        <div class="steps-grid">
+          <div class="step-card">
+            <div>
+              <span class="step-num" data-i18n="s1_n">BƯỚC 1 • 60 GIÂY</span>
+              <h3 data-i18n="s1_t">Đăng Ký Shopee AFF &amp; Lưu ID</h3>
+              <p data-i18n="s1_d">Bấm nút Copy mã KTEVDC7 đăng ký Shopee Affiliate, lấy dãy số Affiliate ID và dán lưu 1 lần trên máy.</p>
+            </div>
+            <div class="step-btns">
+              <button type="button" class="btn btn-dark btn-xs" data-video="v1">▶ Video 35s</button>
+              <a href="https://affiliate.shopee.vn/" data-copy-ref="1" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-xs">🎁 Copy KTEVDC7</a>
+            </div>
+          </div>
+
+          <div class="step-card">
+            <div>
+              <span class="step-num" data-i18n="s2_n">BƯỚC 2 • 3 GIÂY</span>
+              <h3 data-i18n="s2_t">Chọn Kèo 8 Ngách &amp; Gửi Zalo</h3>
+              <p data-i18n="s2_d">Mở Tab Kho Kèo, chọn Gu Ngách (Golf, Gia dụng, Ô tô...), bấm 🔗 Link hoặc 📤 gửi bạn bè &amp; hội nhóm.</p>
+            </div>
+            <div class="step-btns">
+              <button type="button" class="btn btn-dark btn-xs" data-video="v2">▶ Video 35s</button>
+              <button type="button" class="btn btn-outline btn-xs" data-jump-tab="deals" data-i18n="s2_btn">🛍️ Mở Kho Kèo</button>
+            </div>
+          </div>
+
+          <div class="step-card">
+            <div>
+              <span class="step-num" data-i18n="s3_n">BƯỚC 3 • TĂNG 3× LÃI</span>
+              <h3 data-i18n="s3_t">Chống Mất Đơn &amp; Reels</h3>
+              <p data-i18n="s3_d">Áp dụng 4 quy tắc chống mất hoa hồng Shopee &amp; liên kết Facebook Reels để tăng hoa hồng cơ bản.</p>
+            </div>
+            <div class="step-btns">
+              <button type="button" class="btn btn-dark btn-xs" data-video="v3">▶ Video 35s</button>
+              <button type="button" class="btn btn-outline btn-xs" data-jump-tab="link" data-i18n="s3_btn">🔗 Mở Tạo Link</button>
+            </div>
+          </div>
+
+          <div class="step-card">
+            <div>
+              <span class="step-num" data-i18n="s4_n">BƯỚC 4 • TỰ ĐỘNG</span>
+              <h3 data-i18n="s4_t">Dashboard CSV &amp; Thuế 10%</h3>
+              <p data-i18n="s4_d">Lưu Giỏ kèo, thả CSV Shopee/TikTok xem thực nhận sau thuế 10% và xuất Ảnh Khoe Thành Tích 9:16.</p>
+            </div>
+            <div class="step-btns">
+              <button type="button" class="btn btn-dark btn-xs" data-video="v4">▶ Video 35s</button>
+              <button type="button" class="btn btn-outline btn-xs" data-jump-tab="dash" data-i18n="s4_btn">📊 Mở Dashboard</button>
+            </div>
+          </div>
+        </div>
+
+        <div style="margin-top:16px;display:flex;flex-wrap:wrap;gap:10px;justify-content:center;">
+          <a href="https://chromewebstore.google.com/detail/dafanohnjllgcheegcjhopbdihajljba" target="_blank" rel="noopener noreferrer" class="btn btn-emerald btn-xs" data-i18n="btn_cws">🧩 Cài Tool AffiNetVN v2.0 (Chrome Web Store)</a>
+          <button type="button" id="btnOpenInstallExt" class="btn btn-outline btn-xs" data-i18n="btn_pwa">📲 Cài App Điện Thoại PWA (Miễn Phí)</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB VOUCHERS: KHO MÃ GIẢM GIÁ SHOPEE THẬT (CẢ NGƯỜI MUA & KOL) -->
+    <section class="main-tab-panel" id="panel-vouchers">
+      <div class="panel-card">
+        <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;margin-bottom:8px;">
+          <div>
+            <h2 class="section-title" data-i18n="vch_t">🎟️ Kho Mã Giảm Giá Shopee Thật (Cập Nhật Tự Động 2h/Lần)</h2>
+            <p class="section-sub" style="margin-bottom:0;" data-i18n="vch_sub">Tìm nhanh mã giảm giá theo tên shop hoặc mức giảm — mở trên App Shopee để áp cùng Freeship &amp; Voucher Xtra cho giá rẻ nhất!</p>
+          </div>
+          <a id="btnOpenShopeeVoucherHub" href="https://shopee.vn/m/ma-giam-gia" target="_blank" rel="noopener noreferrer" class="btn btn-gold btn-xs" data-i18n="vch_hub_btn">🚀 Mở Kho Voucher Sàn Shopee →</a>
+        </div>
+
+        <div class="vch-guide" data-i18n="vch_guide">
+          🛡️ 2 Bước Vàng Ráp Voucher (Giá Rẻ Nhất &amp; Không Mất Hoa Hồng): (1) Bấm Copy Mã hoặc Lưu Voucher trên App Shopee → (2) Quay lại bấm link sản phẩm từ AffiNet VN để đặt hàng (tránh bấm qua Shopee Live / Video trước khi thanh toán).
+        </div>
+
+        <div class="vch-toolbar">
+          <input type="search" id="voucherSearch" placeholder="🔍 Tìm mã giảm giá, tên shop, % giảm (VD: 10%, 50k, Official, thời trang...)" />
+          <span id="voucherCountBadge" style="font-size:12.5px;font-weight:700;color:#047857;">⏳ Đang tải...</span>
+          <button type="button" id="btnRefreshVouchers" class="btn btn-outline btn-xs" data-i18n="sh_ref">🔄 Cập nhật</button>
+        </div>
+
+        <div class="vch-filters" id="voucherFilters">
+          <button type="button" class="vch-chip active" data-vf="all" data-i18n="vf_all">⚡ Tất cả mã</button>
+          <button type="button" class="vch-chip" data-vf="pct" data-i18n="vf_pct">🔥 Giảm theo %</button>
+          <button type="button" class="vch-chip" data-vf="cash" data-i18n="vf_cash">💵 Giảm tiền mặt</button>
+          <button type="button" class="vch-chip" data-vf="mall" data-i18n="vf_mall">🏪 Official / Mall</button>
+          <button type="button" class="vch-chip" data-vf="lowmin" data-i18n="vf_low">🎯 Đơn tối thiểu thấp</button>
+        </div>
+
+        <div class="vch-grid" id="voucherGrid"></div>
+      </div>
+    </section>
+
+    <!-- TAB 5: PRO STUDIO (GÓI NÂNG CAO v7.0 — SẮP RA MẮT) -->
+    <section class="main-tab-panel kol-only" id="panel-pro">
+      <div class="panel-card">
+        <div class="pro-banner">
+          <div>
+            <span class="pro-banner-pill" data-i18n="pro_badge">✨ GÓI PRO • LỘ TRÌNH v7.0</span>
+            <h2 data-i18n="pro_title">AffiNet VN Pro Studio — Bộ Công Cụ Nhà Sáng Tạo</h2>
+            <p data-i18n="pro_sub">Toàn bộ công cụ hiện tại (v6.1.x) đều 100% Miễn phí &amp; không cần đăng nhập. Khi hoàn thiện Gói Pro (v7.0), các công cụ AI làm nội dung &amp; phân tích chuyên sâu dưới đây sẽ được mở ngay tại tab này.</p>
+          </div>
+        </div>
+
+        <div class="pro-grid">
+          <div class="pro-card">
+            <div>
+              <div class="pro-card-top">
+                <span class="pro-ico">🎨</span>
+                <span class="pro-status" data-i18n="pro_soon">⏳ Sắp ra mắt • v7.0</span>
+              </div>
+              <h3 data-i18n="pro_c1_t">Tạo Ảnh AI Bán Hàng</h3>
+              <p data-i18n="pro_c1_d">Tự động tạo poster sản phẩm, ảnh review đẹp mắt &amp; thumbnail chuẩn khung Reels / TikTok trực tiếp từ link Shopee.</p>
+            </div>
+          </div>
+
+          <div class="pro-card">
+            <div>
+              <div class="pro-card-top">
+                <span class="pro-ico">🎬</span>
+                <span class="pro-status" data-i18n="pro_soon">⏳ Sắp ra mắt • v7.0</span>
+              </div>
+              <h3 data-i18n="pro_c2_t">Tạo Clip / Video AI Ngắn</h3>
+              <p data-i18n="pro_c2_d">Dựng nhanh video ngắn 15–30 giây giới thiệu sản phẩm có giọng đọc &amp; phụ đề tự động để đăng Facebook Reels, TikTok, Shorts.</p>
+            </div>
+          </div>
+
+          <div class="pro-card">
+            <div>
+              <div class="pro-card-top">
+                <span class="pro-ico">✍️</span>
+                <span class="pro-status" data-i18n="pro_soon">⏳ Sắp ra mắt • v7.0</span>
+              </div>
+              <h3 data-i18n="pro_c3_t">Trợ Lý Sáng Tạo Nội Dung</h3>
+              <p data-i18n="pro_c3_d">Gợi ý hook 3 giây đầu, kịch bản review chân thực, caption đa nền tảng &amp; bộ hashtag chuẩn ngách giúp tăng tỷ lệ chốt đơn.</p>
+            </div>
+          </div>
+
+          <div class="pro-card">
+            <div>
+              <div class="pro-card-top">
+                <span class="pro-ico">📊</span>
+                <span class="pro-status" data-i18n="pro_soon">⏳ Sắp ra mắt • v7.0</span>
+              </div>
+              <h3 data-i18n="pro_c4_t">Phân Tích Chuyên Sâu &amp; Sổ Thuế S1a</h3>
+              <p data-i18n="pro_c4_d">Phân tích sản phẩm xu hướng, đối chiếu hiệu suất Sub-ID, xuất Excel Sổ Doanh Thu S1a (NĐ 252/2026) &amp; hỗ trợ chính sách thuế.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="pro-cta-bar">
+          <span data-i18n="pro_cta_txt">💡 Bạn muốn ưu tiên mở công cụ nào trước trong bản Pro v7.0? Góp ý trực tiếp trong Cộng đồng AffiNet VN:</span>
+          <div style="display:flex;flex-wrap:wrap;gap:8px;">
+            <a href="https://www.facebook.com/groups/937089652823587" target="_blank" rel="noopener noreferrer" class="btn btn-emerald btn-xs" data-i18n="pro_btn_fb">👥 Cộng Đồng Facebook</a>
+            <a href="https://t.me/+rJmQoN_qnAk1NmU1" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-xs" data-i18n="pro_btn_tg">✈️ Nhóm Telegram KOL</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 1-Line Trust Ribbon -->
+    <div class="trust-strip">
+      <strong data-i18n="tr_title">🛡️ Cam Kết 3 KHÔNG:</strong>
+      <span data-i18n="tr_1">✅ 1. KHÔNG can thiệp link (100% ID của bạn)</span>
+      <span>•</span>
+      <span data-i18n="tr_2">✅ 2. KHÔNG thu thập dữ liệu (100% cục bộ)</span>
+      <span>•</span>
+      <span data-i18n="tr_3">✅ 3. KHÔNG link chết / hàng kém chất lượng</span>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div style="display:flex;flex-wrap:wrap;align-items:center;gap:6px;">
+        <strong>AffiNet VN</strong>
+        <span style="background:#ecfdf5;color:#047857;border:1px solid #a7f3d0;padding:1px 7px;border-radius:999px;font-size:11.5px;font-weight:700;">v6.1.2</span>
+        <span>• Founder &amp; CEO:</span>
+        <a href="https://www.facebook.com/tranvantrieu.thestoneman" target="_blank" rel="noopener noreferrer" style="display:inline-flex;align-items:center;gap:4px;font-weight:700;color:#1877f2;text-decoration:none;background:#eff6ff;border:1px solid #bfdbfe;padding:1px 8px;border-radius:999px;font-size:12px;"><span>📘</span><span>Trần Văn Triều</span></a>
+      </div>
+      <div style="display:flex;gap:14px;">
+        <a href="/tinh-thue.html" data-i18n="ft_tax">Tính Lãi &amp; Thuế</a>
+        <a href="/privacy.html">Privacy Policy</a>
+        <span>&copy; 2026 AffiNet VN</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Bottom 4-Tab Bar -->
+  <nav class="mobile-tabbar" aria-label="Mobile App Menu">
+    <button type="button" class="kol-only" data-mtab="link"><span>🔗</span><span data-i18n="mb_link">Tạo Link</span></button>
+    <button type="button" data-mtab="deals" data-buyer-view="all"><span>🛍️</span><span id="mobDealsLbl">Kho Kèo</span></button>
+    <button type="button" class="buyer-only" data-mtab="deals" data-buyer-view="discount"><span>🔥</span><span data-i18n="mb_disc">Giảm Giá</span></button>
+    <button type="button" class="buyer-only" data-mtab="deals" data-buyer-view="upcoming"><span>⏰</span><span data-i18n="mb_up">Chờ Chốt</span></button>
+    <button type="button" class="buyer-only" data-mtab="vouchers"><span>🎟️</span><span data-i18n="mb_vch">Voucher</span></button>
+    <button type="button" class="kol-only" data-mtab="dash"><span>📊</span><span>Dashboard</span></button>
+    <button type="button" class="kol-only" data-mtab="start"><span>🚀</span><span data-i18n="mb_start">Bắt Đầu</span></button>
+    <button type="button" class="kol-only" data-mtab="pro"><span>✨</span><span>Pro</span></button>
+  </nav>
+
+  <!-- Direct Video Modal -->
+  <div class="modal-bg" id="videoModal" role="dialog" aria-modal="true">
+    <div class="modal-box">
+      <div class="modal-hdr">
+        <span id="vidModalTitle">🎬 Video Hướng Dẫn AffiNet VN (35s)</span>
+        <button type="button" id="btnCloseVideo" class="modal-close">✕</button>
+      </div>
+      <div class="modal-body">
+        <video id="vPlayer" preload="none" playsinline controls></video>
+        <div id="vFallback" class="vid-fallback"></div>
+        <div style="margin-top:12px;display:flex;gap:8px;flex-wrap:wrap;">
+          <a href="https://t.me/TheStoneMan_bot" target="_blank" rel="noopener noreferrer" class="btn btn-emerald btn-xs" style="flex:1;" data-i18n="md_bot">🤖 Hỏi Bot 24/7</a>
+          <a href="https://t.me/+rJmQoN_qnAk1NmU1" target="_blank" rel="noopener noreferrer" class="btn btn-gold btn-xs" style="flex:1;" data-i18n="md_tg">✈️ Nhóm KOL Telegram</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Viral Achievement Card Modal (HTML5 Canvas 9:16) -->
+  <div class="modal-bg" id="achModal" role="dialog" aria-modal="true">
+    <div class="modal-box">
+      <div class="modal-hdr">
+        <span data-i18n="ach_hdr">🎨 Ảnh Khoe Thành Tích 9:16 (Canvas)</span>
+        <button type="button" id="btnCloseAch" class="modal-close">✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="ach-canvas-wrap">
+          <canvas id="achCanvas"></canvas>
+        </div>
+        <label style="display:flex;align-items:center;gap:8px;font-size:13px;font-weight:700;color:#0f172a;margin-bottom:10px;cursor:pointer;">
+          <input type="checkbox" id="achHideMoney" />
+          <span data-i18n="ach_hide">🙈 Che số tiền chi tiết (chỉ hiện mức thu nhập Hạng B / A / S / S+)</span>
+        </label>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;">
+          <button type="button" id="btnDownloadAch" class="btn btn-emerald" style="flex:1;" data-i18n="ach_dl">⬇️ Tải Ảnh PNG</button>
+          <button type="button" id="btnShareAch" class="btn btn-gold" style="flex:1;" data-i18n="ach_sh">📤 Chia Sẻ Ngay</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- PWA Install Modal -->
+  <div class="modal-bg" id="pwaModal" role="dialog" aria-modal="true">
+    <div class="modal-box">
+      <div class="modal-hdr">
+        <span data-i18n="pwa_hdr">📲 Cài AffiNet VN Ra Màn Hình Chính (0 MB)</span>
+        <button type="button" id="btnOkPwa" class="modal-close">✕</button>
+      </div>
+      <div class="modal-body" style="font-size:13px;color:#334155;line-height:1.6;">
+        <p style="margin-top:0;" data-i18n="pwa_ios">🍎 Trên iPhone (Safari): Bấm nút Chia sẻ (↑) → Thêm vào MH chính → Thêm.</p>
+        <p data-i18n="pwa_and">🤖 Trên Android (Chrome): Bấm 3 chấm (⋮) → Cài đặt ứng dụng / Thêm vào màn hình chính.</p>
+        <p data-i18n="pwa_pc">💻 Trên Máy tính: Bấm 3 chấm (⋮) → Cài đặt trang dưới dạng ứng dụng.</p>
+        <button type="button" id="btnNativeInstallNow" class="btn btn-emerald" style="width:100%;display:none;" data-i18n="pwa_now">⚡ Bấm Cài Ngay Lập Tức</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating 24/7 Bot Button -->
+  <div class="fab-wrap">
+    <a href="https://t.me/TheStoneMan_bot" target="_blank" rel="noopener noreferrer" class="fab-btn"><span>🤖</span><span data-i18n="fab_bot">Bot Trợ Lý 24/7</span></a>
+  </div>
+
+  <script src="/js/achievement-card.js?v=6.1.2" defer></script>
+  <script src="/js/app.js?v=6.1.2" defer></script>
+</body>
+</html>
