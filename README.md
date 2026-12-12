@@ -10,7 +10,7 @@
 
 ## 🇻🇳 Tiếng Việt — Giới Thiệu Nhanh
 
-**AffiNet VN (`v6.1.2`)** là bộ công cụ **Web + PWA + Chrome Extension** mã nguồn mở (phần giao diện & tiện ích) giúp **mọi nhà làm Affiliate Shopee minh bạch trong 3 giây** và giúp **người mua săn Deal / Kho Voucher Shopee thật**.
+**AffiNet VN (`v6.1.3`)** là bộ công cụ **Web + PWA + Chrome Extension** mã nguồn mở (phần giao diện & tiện ích) giúp **mọi nhà làm Affiliate Shopee minh bạch trong 3 giây** và giúp **người mua săn Deal / Kho Voucher Shopee thật**.
 
 ### 🛡️ Cam Kết 3 KHÔNG (Kiểm Chứng Trực Tiếp Qua Mã Nguồn)
 1. **KHÔNG can thiệp link KOL:** Chế độ KOL gắn **100% Affiliate ID của chính bạn** (lưu cục bộ trên trình duyệt).
@@ -29,7 +29,7 @@
 
 ## 🇬🇧 English — Overview
 
-**AffiNet VN (`v6.1.2`)** is a bilingual (**VI / EN**), privacy-first Shopee Affiliate & Live Deal toolkit built for creators, everyday affiliates, and expats living in Vietnam.
+**AffiNet VN (`v6.1.3`)** is a bilingual (**VI / EN**), privacy-first Shopee Affiliate & Live Deal toolkit built for creators, everyday affiliates, and expats living in Vietnam.
 
 - **Zero Login & 100% Local Privacy:** Affiliate IDs, CSV reports, and saved lists never leave your browser.
 - **Transparent Open-Source Client:** Inspect `web/` and `extension/` directly to verify zero hidden tracking or ID hijacking.
@@ -40,7 +40,7 @@
 ## 📁 Repository Structure
 
 ```text
-├── web/                        # Hardened Zero-innerHTML Web App & PWA (v6.1.2)
+├── web/                        # Hardened Zero-innerHTML Web App & PWA (v6.1.3)
 │   ├── index.html              # Main bilingual VI/EN app
 │   ├── tinh-thue.html          # 2026 10% Affiliate Tax Calculator (Decree 252/2026)
 │   ├── privacy.html            # Privacy Policy
